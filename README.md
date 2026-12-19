@@ -142,7 +142,6 @@ under the terms of their original providers.
 
 ## DOI and citation
 
-The persistent DOI for this archive is **[ARCHIVE_DOI]**. The placeholder is
-replaced with the identifier assigned by the repository after publication.
-Please cite both the journal article and this archive when you reuse the code
-or data.
+The persistent DOI for this archive is **10.5281/zenodo.25423194**
+(https://doi.org/10.5281/zenodo.25423194). Please cite both the journal
+article and this archive when you reuse the code or data.
