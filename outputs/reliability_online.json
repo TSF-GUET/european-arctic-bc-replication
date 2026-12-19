@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-02T00:44:44",
+  "model": "deepseek-flash",
+  "temperature": 0.2,
+  "n_runs": 10,
+  "events": {
+    "event1": {
+      "event": "event1",
+      "temperature": 0.2,
+      "n_runs": 10,
+      "fuel_counts": {
+        "HSFO": 10
+      },
+      "modal_fuel": "HSFO",
+      "agreement_rate": 1.0,
+      "wilson_low": 0.7224598312333834,
+      "wilson_high": 1.0,
+      "grounding_rate": 1.0,
+      "all_succeeded_rate": 1.0,
+      "iteration_values": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "iteration_min": 4,
+      "iteration_max": 4,
+      "modal_tool_sequence": [
+        "policy_search",
+        "optimize_speed",
+        "compare_fuels",
+        "black_carbon"
+      ],
+      "tool_sequence_agreement": 1.0,
+      "speed": {
+        "mean": 12.705444062817389,
+        "std": 0.0,
+        "minimum": 12.705444062817387,
+        "maximum": 12.705444062817387
+      },
+      "tce_per_day": {
+        "mean": 23499.66038658703,
+        "std": 0.0,
+        "minimum": 23499.66038658703,
+        "maximum": 23499.66038658703
+      },
+      "total_cost": {
+        "mean": 330196.17373705475,
+        "std": 0.0,
+        "minimum": 330196.17373705475,
+        "maximum": 330196.17373705475
+      },
+      "bc_kg": {
+        "mean": 73.8183550945287,
+        "std": 0.0,
+        "minimum": 73.81835509452871,
+        "maximum": 73.81835509452871
+      },
+      "deterministic": true
+    },
+    "event2": {
+      "event": "event2",
+      "temperature": 0.2,
+      "n_runs": 10,
+      "fuel_counts": {
+        "VLSFO": 10
+      },
+      "modal_fuel": "VLSFO",
+      "agreement_rate": 1.0,
+      "wilson_low": 0.7224598312333834,
+      "wilson_high": 1.0,
+      "grounding_rate": 1.0,
+      "all_succeeded_rate": 1.0,
+      "iteration_values": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "iteration_min": 4,
+      "iteration_max": 4,
+      "modal_tool_sequence": [
+        "policy_search",
+        "optimize_speed",
+        "compare_fuels",
+        "black_carbon"
+      ],
+      "tool_sequence_agreement": 1.0,
+      "speed": {
+        "mean": 12.705444062817389,
+        "std": 0.0,
+        "minimum": 12.705444062817387,
+        "maximum": 12.705444062817387
+      },
+      "tce_per_day": {
+        "mean": 23499.66038658703,
+        "std": 0.0,
+        "minimum": 23499.66038658703,
+        "maximum": 23499.66038658703
+      },
+      "total_cost": {
+        "mean": 339476.65533159865,
+        "std": 0.0,
+        "minimum": 339476.65533159865,
+        "maximum": 339476.65533159865
+      },
+      "bc_kg": {
+        "mean": 173.36658441324042,
+        "std": 0.0,
+        "minimum": 173.36658441324042,
+        "maximum": 173.36658441324042
+      },
+      "deterministic": true
+    }
+  }
+}

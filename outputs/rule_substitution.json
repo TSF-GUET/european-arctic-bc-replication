@@ -1,0 +1,517 @@
+{
+  "generated_at": "2026-12-01T23:38:32",
+  "reviewer_point": "R1-C6 / R2-M4",
+  "report": {
+    "n_contexts": 12,
+    "n_profiles": 5,
+    "agreement_rows": [
+      {
+        "context_id": "imo2020_s0",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s0",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s0",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s0",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s0",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s1",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s1",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s1",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s1",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s1",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s2",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s2",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s2",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s2",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s2",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s3",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s3",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s3",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s3",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s3",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s4",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s4",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s4",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s4",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s4",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s5",
+        "event_key": "imo2020",
+        "profile_id": "agent_tce",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s5",
+        "event_key": "imo2020",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s5",
+        "event_key": "imo2020",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s5",
+        "event_key": "imo2020",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "imo2020_s5",
+        "event_key": "imo2020",
+        "profile_id": "agent_bc",
+        "llm_fuel": "HSFO",
+        "rule_fuel": "HSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s0",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s0",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s0",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s0",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s0",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s1",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s1",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s1",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s1",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s1",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s2",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s2",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s2",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s2",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s2",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s3",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s3",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s3",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s3",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s3",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s4",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s4",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s4",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s4",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s4",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s5",
+        "event_key": "hfo2024",
+        "profile_id": "agent_tce",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s5",
+        "event_key": "hfo2024",
+        "profile_id": "agent_risk",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s5",
+        "event_key": "hfo2024",
+        "profile_id": "agent_capital",
+        "llm_fuel": "VLSFO",
+        "rule_fuel": "VLSFO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s5",
+        "event_key": "hfo2024",
+        "profile_id": "agent_env",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      },
+      {
+        "context_id": "hfo2024_s5",
+        "event_key": "hfo2024",
+        "profile_id": "agent_bc",
+        "llm_fuel": "MGO",
+        "rule_fuel": "MGO",
+        "agree": true
+      }
+    ],
+    "agreement_summary": {
+      "n_pairs": 60,
+      "n_agree": 60,
+      "agreement_rate": 1.0,
+      "wilson_low": 0.9398,
+      "wilson_high": 1.0
+    },
+    "grounding_dependence": {
+      "n_contexts": 12,
+      "n_flag_unknown": 12,
+      "n_rule_blocked": 12,
+      "dependence_rate": 1.0
+    },
+    "abstention_audit": {
+      "n_retrieval_failed": 12,
+      "n_llm_abstain": 12,
+      "n_rule_blocked": 12,
+      "n_force_fed_ungrounded": 12
+    },
+    "live_llm_pairs": 2,
+    "live_llm_agreement": 1.0
+  },
+  "notes": [
+    "The reference policy is the deterministic strategy the system prompt requires, not a measurement of a live model.",
+    "The final choice is an argmax over tool-derived values, so a rule reproduces it on every grounded pair.",
+    "The rule cannot interpret policy text, and it cannot derive the compliance flag that the language model grounds in retrieval.",
+    "A failed retrieval forces abstention, while a force-fed wrong flag would release an ungrounded decision that the gate prevents."
+  ]
+}

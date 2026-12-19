@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-01T09:53:13",
+  "study": {
+    "pre_price": 500.0,
+    "post_price": 700.0,
+    "n_units": 100,
+    "anchored_residual_sd": 2.1597,
+    "true_effect": -2.0584,
+    "observed_att": -2.3222,
+    "observed_se": 0.9282,
+    "correct_gate": {
+      "observed": -2.3222008317483533,
+      "observed_se": 0.9281528138524605,
+      "simulated": -2.0583842828872587,
+      "scale": 0.9281528138524605,
+      "standardized_discrepancy": 0.2842382686597457,
+      "tolerance": 1.0,
+      "passed": true,
+      "reason": "The standardized discrepancy of 0.284 is within the frozen tolerance of 1.000, so the gate passes."
+    },
+    "misspecified_gate": {
+      "observed": -2.3222008317483533,
+      "observed_se": 0.9281528138524605,
+      "simulated": 0.0,
+      "scale": 0.9281528138524605,
+      "standardized_discrepancy": 2.501959588001089,
+      "tolerance": 1.0,
+      "passed": false,
+      "reason": "The standardized discrepancy of 2.502 exceeds the frozen tolerance of 1.000, so the gate blocks."
+    }
+  }
+}

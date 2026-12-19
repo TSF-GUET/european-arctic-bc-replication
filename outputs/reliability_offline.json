@@ -1,0 +1,289 @@
+{
+  "generated_at": "2026-12-02T00:43:11",
+  "n_runs": 20,
+  "events": {
+    "event1": {
+      "greedy": {
+        "event": "event1",
+        "temperature": 0.0,
+        "n_runs": 20,
+        "fuel_counts": {
+          "HSFO": 20
+        },
+        "modal_fuel": "HSFO",
+        "agreement_rate": 1.0,
+        "wilson_low": 0.8388698745050667,
+        "wilson_high": 1.0,
+        "grounding_rate": 0.0,
+        "all_succeeded_rate": 1.0,
+        "iteration_values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "iteration_min": 4,
+        "iteration_max": 4,
+        "modal_tool_sequence": [
+          "optimize_speed",
+          "compare_fuels",
+          "black_carbon"
+        ],
+        "tool_sequence_agreement": 1.0,
+        "speed": {
+          "mean": 12.705444062817385,
+          "std": 0.0,
+          "minimum": 12.705444062817387,
+          "maximum": 12.705444062817387
+        },
+        "tce_per_day": {
+          "mean": 23499.66038658703,
+          "std": 0.0,
+          "minimum": 23499.66038658703,
+          "maximum": 23499.66038658703
+        },
+        "total_cost": {
+          "mean": 330196.17373705475,
+          "std": 0.0,
+          "minimum": 330196.17373705475,
+          "maximum": 330196.17373705475
+        },
+        "bc_kg": {
+          "mean": 73.8183550945287,
+          "std": 0.0,
+          "minimum": 73.81835509452871,
+          "maximum": 73.81835509452871
+        },
+        "deterministic": true
+      },
+      "stochastic": {
+        "event": "event1",
+        "temperature": 1.0,
+        "n_runs": 20,
+        "fuel_counts": {
+          "VLSFO": 3,
+          "HSFO": 16,
+          "MGO": 1
+        },
+        "modal_fuel": "HSFO",
+        "agreement_rate": 0.8,
+        "wilson_low": 0.5839782779742401,
+        "wilson_high": 0.9193436467288,
+        "grounding_rate": 0.0,
+        "all_succeeded_rate": 1.0,
+        "iteration_values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "iteration_min": 4,
+        "iteration_max": 4,
+        "modal_tool_sequence": [
+          "optimize_speed",
+          "compare_fuels",
+          "black_carbon"
+        ],
+        "tool_sequence_agreement": 1.0,
+        "speed": {
+          "mean": 12.705444062817385,
+          "std": 0.0,
+          "minimum": 12.705444062817387,
+          "maximum": 12.705444062817387
+        },
+        "tce_per_day": {
+          "mean": 23499.66038658703,
+          "std": 0.0,
+          "minimum": 23499.66038658703,
+          "maximum": 23499.66038658703
+        },
+        "total_cost": {
+          "mean": 334881.24218372686,
+          "std": 14416.855235970716,
+          "minimum": 330196.17373705475,
+          "maximum": 396056.0978868651
+        },
+        "bc_kg": {
+          "mean": 93.72800095827104,
+          "std": 39.81929172748468,
+          "minimum": 73.81835509452871,
+          "maximum": 173.36658441324042
+        },
+        "deterministic": false
+      }
+    },
+    "event2": {
+      "greedy": {
+        "event": "event2",
+        "temperature": 0.0,
+        "n_runs": 20,
+        "fuel_counts": {
+          "VLSFO": 20
+        },
+        "modal_fuel": "VLSFO",
+        "agreement_rate": 1.0,
+        "wilson_low": 0.8388698745050667,
+        "wilson_high": 1.0,
+        "grounding_rate": 0.0,
+        "all_succeeded_rate": 1.0,
+        "iteration_values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "iteration_min": 4,
+        "iteration_max": 4,
+        "modal_tool_sequence": [
+          "optimize_speed",
+          "compare_fuels",
+          "black_carbon"
+        ],
+        "tool_sequence_agreement": 1.0,
+        "speed": {
+          "mean": 12.705444062817385,
+          "std": 0.0,
+          "minimum": 12.705444062817387,
+          "maximum": 12.705444062817387
+        },
+        "tce_per_day": {
+          "mean": 23499.66038658703,
+          "std": 0.0,
+          "minimum": 23499.66038658703,
+          "maximum": 23499.66038658703
+        },
+        "total_cost": {
+          "mean": 339476.65533159865,
+          "std": 0.0,
+          "minimum": 339476.65533159865,
+          "maximum": 339476.65533159865
+        },
+        "bc_kg": {
+          "mean": 173.36658441324045,
+          "std": 0.0,
+          "minimum": 173.36658441324042,
+          "maximum": 173.36658441324042
+        },
+        "deterministic": true
+      },
+      "stochastic": {
+        "event": "event2",
+        "temperature": 1.0,
+        "n_runs": 20,
+        "fuel_counts": {
+          "MGO": 4,
+          "VLSFO": 16
+        },
+        "modal_fuel": "VLSFO",
+        "agreement_rate": 0.8,
+        "wilson_low": 0.5839782779742401,
+        "wilson_high": 0.9193436467288,
+        "grounding_rate": 0.0,
+        "all_succeeded_rate": 1.0,
+        "iteration_values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "iteration_min": 4,
+        "iteration_max": 4,
+        "modal_tool_sequence": [
+          "optimize_speed",
+          "compare_fuels",
+          "black_carbon"
+        ],
+        "tool_sequence_agreement": 1.0,
+        "speed": {
+          "mean": 12.705444062817385,
+          "std": 0.0,
+          "minimum": 12.705444062817387,
+          "maximum": 12.705444062817387
+        },
+        "tce_per_day": {
+          "mean": 23499.66038658703,
+          "std": 0.0,
+          "minimum": 23499.66038658703,
+          "maximum": 23499.66038658703
+        },
+        "total_cost": {
+          "mean": 350792.54384265194,
+          "std": 22631.777022106573,
+          "minimum": 339476.65533159865,
+          "maximum": 396056.0978868651
+        },
+        "bc_kg": {
+          "mean": 173.36658441324045,
+          "std": 0.0,
+          "minimum": 173.36658441324042,
+          "maximum": 173.36658441324042
+        },
+        "deterministic": false
+      }
+    }
+  }
+}

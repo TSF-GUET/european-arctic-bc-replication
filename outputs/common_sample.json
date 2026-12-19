@@ -1,0 +1,113 @@
+{
+  "generated_at": "2026-12-02T01:35:26",
+  "reviewer_point": "common_sample",
+  "report": {
+    "events": [
+      {
+        "event_key": "imo2020",
+        "event_title": "IMO 2020 global sulfur cap",
+        "full_wind": {
+          "spec": "A_full_sample_wind",
+          "sample": "full",
+          "controls": [
+            "u10",
+            "v10"
+          ],
+          "n_obs": 35980,
+          "att": 0.6009,
+          "std_error": 0.1198,
+          "ci_low": 0.366,
+          "ci_high": 0.8358
+        },
+        "common_wind": {
+          "spec": "A_prime_common_sample_wind",
+          "sample": "common",
+          "controls": [
+            "u10",
+            "v10"
+          ],
+          "n_obs": 29000,
+          "att": 0.4026,
+          "std_error": 0.1284,
+          "ci_low": 0.151,
+          "ci_high": 0.6542
+        },
+        "common_all": {
+          "spec": "B_common_sample_all_controls",
+          "sample": "common",
+          "controls": [
+            "u10",
+            "v10",
+            "swh",
+            "sic"
+          ],
+          "n_obs": 29000,
+          "att": 0.3732,
+          "std_error": 0.1264,
+          "ci_low": 0.1255,
+          "ci_high": 0.6209
+        },
+        "sample_composition_effect": -0.1983,
+        "control_effect": -0.0294,
+        "total_change": -0.2277,
+        "sample_composition_share": 0.8709,
+        "control_share": 0.1291
+      },
+      {
+        "event_key": "hfo2024",
+        "event_title": "Arctic HFO ban",
+        "full_wind": {
+          "spec": "A_full_sample_wind",
+          "sample": "full",
+          "controls": [
+            "u10",
+            "v10"
+          ],
+          "n_obs": 35980,
+          "att": 1.0612,
+          "std_error": 0.1582,
+          "ci_low": 0.7511,
+          "ci_high": 1.3713
+        },
+        "common_wind": {
+          "spec": "A_prime_common_sample_wind",
+          "sample": "common",
+          "controls": [
+            "u10",
+            "v10"
+          ],
+          "n_obs": 29000,
+          "att": 0.8215,
+          "std_error": 0.1624,
+          "ci_low": 0.5031,
+          "ci_high": 1.1398
+        },
+        "common_all": {
+          "spec": "B_common_sample_all_controls",
+          "sample": "common",
+          "controls": [
+            "u10",
+            "v10",
+            "swh",
+            "sic"
+          ],
+          "n_obs": 29000,
+          "att": 0.7568,
+          "std_error": 0.1561,
+          "ci_low": 0.4509,
+          "ci_high": 1.0627
+        },
+        "sample_composition_effect": -0.2397,
+        "control_effect": -0.0647,
+        "total_change": -0.3044,
+        "sample_composition_share": 0.7875,
+        "control_share": 0.2125
+      }
+    ]
+  },
+  "notes": [
+    "The wind-only and full-control models share one identical complete-case sample, so their contrast is the pure control effect.",
+    "The contrast between the full-sample and common-sample wind models is the sample-composition effect.",
+    "The sample change dominates the contraction, and the added wave and ice controls contribute only a small residual."
+  ]
+}

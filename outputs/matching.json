@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-01T21:31:06",
+  "reviewer_point": "R1-C2",
+  "caliper": 1.0,
+  "trim": 0.01,
+  "study": {
+    "n_units": 267,
+    "n_treated_units": 167,
+    "n_control_units": 100,
+    "n_treated_units_missing_swh": 76,
+    "geo_propensity_separated": true,
+    "headline_two_by_two_att": 0.488839520302796,
+    "specs": [
+      {
+        "specification": "nn_geo_env",
+        "method": "nearest neighbor with replacement",
+        "covars": [
+          "latitude",
+          "longitude",
+          "u10",
+          "v10"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 100,
+        "caliper": 1.0,
+        "n_controls_used": 4,
+        "n_treated_within_caliper": 0,
+        "nearest_distance_min": 2.145556694875751,
+        "nearest_distance_median": 3.463541624076334,
+        "nearest_distance_max": 4.150055033011741,
+        "weighted_att": 0.488839520302796,
+        "balance": [
+          {
+            "covariate": "latitude",
+            "smd_before": 3.993310345505987,
+            "smd_after": 3.730371154208555
+          },
+          {
+            "covariate": "longitude",
+            "smd_before": 2.90926339040555,
+            "smd_after": 2.6459056998957458
+          },
+          {
+            "covariate": "u10",
+            "smd_before": -2.350583935977338,
+            "smd_after": -2.3492892113046753
+          },
+          {
+            "covariate": "v10",
+            "smd_before": -3.1105275597916067,
+            "smd_after": -3.1995171166273826
+          }
+        ],
+        "propensity": null
+      },
+      {
+        "specification": "nn_env_only",
+        "method": "nearest neighbor with replacement",
+        "covars": [
+          "u10",
+          "v10"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 100,
+        "caliper": 1.0,
+        "n_controls_used": 8,
+        "n_treated_within_caliper": 45,
+        "nearest_distance_min": 0.010909717334301114,
+        "nearest_distance_median": 2.2332318167648784,
+        "nearest_distance_max": 3.295985185296965,
+        "weighted_att": 2.7182073710026,
+        "balance": [
+          {
+            "covariate": "u10",
+            "smd_before": -2.350583935977338,
+            "smd_after": -2.281423676445579
+          },
+          {
+            "covariate": "v10",
+            "smd_before": -3.1105275597916067,
+            "smd_after": -2.3121071003850595
+          }
+        ],
+        "propensity": null
+      },
+      {
+        "specification": "ipw_env_only",
+        "method": "inverse probability weighting",
+        "covars": [
+          "u10",
+          "v10"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 100,
+        "caliper": null,
+        "n_controls_used": 100,
+        "n_treated_within_caliper": 167,
+        "nearest_distance_min": 0.010909717334301114,
+        "nearest_distance_median": 2.2332318167648784,
+        "nearest_distance_max": 3.295985185296965,
+        "weighted_att": 0.7651535608587077,
+        "balance": [
+          {
+            "covariate": "u10",
+            "smd_before": -2.350583935977338,
+            "smd_after": -2.2657605807287187
+          },
+          {
+            "covariate": "v10",
+            "smd_before": -3.1105275597916067,
+            "smd_after": -2.400707473934296
+          }
+        ],
+        "propensity": {
+          "covars": [
+            "u10",
+            "v10"
+          ],
+          "separated": false,
+          "ps_treated_min": 0.2631459244263271,
+          "ps_treated_max": 1.0,
+          "ps_control_min": 1.5419873629201495e-05,
+          "ps_control_max": 0.7757082245223386
+        }
+      },
+      {
+        "specification": "nn_env_swh_complete",
+        "method": "nearest neighbor with replacement",
+        "covars": [
+          "u10",
+          "v10",
+          "swh"
+        ],
+        "n_treated_units": 91,
+        "n_control_units": 100,
+        "caliper": 1.0,
+        "n_controls_used": 9,
+        "n_treated_within_caliper": 8,
+        "nearest_distance_min": 0.8273008496659429,
+        "nearest_distance_median": 1.4829164693291697,
+        "nearest_distance_max": 4.236944131053884,
+        "weighted_att": 0.191143610041701,
+        "balance": [
+          {
+            "covariate": "u10",
+            "smd_before": -1.8156393362666794,
+            "smd_after": -1.5099266444216648
+          },
+          {
+            "covariate": "v10",
+            "smd_before": -2.6767110181065497,
+            "smd_after": -2.319397577114207
+          },
+          {
+            "covariate": "swh",
+            "smd_before": -1.770237117435893,
+            "smd_after": -0.6371451387408423
+          }
+        ],
+        "propensity": null
+      }
+    ]
+  },
+  "att_range": [
+    0.191143610041701,
+    2.7182073710026
+  ],
+  "notes": [
+    "Latitude does not overlap across treated and control units, so the full-set propensity score is perfectly separated.",
+    "A positive ATT marks a narrowing of the treated-control speed gap rather than an absolute acceleration.",
+    "The wide ATT range shows that the estimate is sensitive to the comparability assumption, which supports a cautious reading."
+  ]
+}

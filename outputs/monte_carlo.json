@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-02T01:21:29",
+  "reviewer_point": "M8",
+  "report": {
+    "seed": 20261202,
+    "n_replicates": 200,
+    "scenarios": [
+      {
+        "scenario": "correct_nonzero_effect",
+        "description": "Correctly specified two-way design with a true effect of 2.0, which tests bias, root mean squared error, interval coverage and power.",
+        "n_replicates": 200,
+        "true_att": 2.0,
+        "mean_estimate": 1.996,
+        "bias": -0.004,
+        "rmse": 0.0911,
+        "sd_estimate": 0.0912,
+        "mean_se": 0.093,
+        "se_calibration_ratio": 1.0197,
+        "coverage_95": 0.95,
+        "rejection_rate": 1.0,
+        "diagnostic_detection_rate": null
+      },
+      {
+        "scenario": "zero_effect_test_size",
+        "description": "Correctly specified design with a null effect, whose rejection rate is the empirical five-percent test size.",
+        "n_replicates": 200,
+        "true_att": 0.0,
+        "mean_estimate": -0.004,
+        "bias": -0.004,
+        "rmse": 0.0911,
+        "sd_estimate": 0.0912,
+        "mean_se": 0.093,
+        "se_calibration_ratio": 1.0197,
+        "coverage_95": 0.95,
+        "rejection_rate": 0.05,
+        "diagnostic_detection_rate": null
+      },
+      {
+        "scenario": "differential_trend_misspecification",
+        "description": "Null level effect with a treated-specific trend that breaks parallel trends, together with the Wald detection rate.",
+        "n_replicates": 200,
+        "true_att": 0.0,
+        "mean_estimate": 3.596,
+        "bias": 3.596,
+        "rmse": 3.5972,
+        "sd_estimate": 0.0912,
+        "mean_se": 0.093,
+        "se_calibration_ratio": 1.0197,
+        "coverage_95": 0.0,
+        "rejection_rate": 1.0,
+        "diagnostic_detection_rate": 1.0
+      },
+      {
+        "scenario": "wrong_policy_date",
+        "description": "Null effect with the event moved four periods earlier, which tests whether a false date creates a spurious effect.",
+        "n_replicates": 200,
+        "true_att": 0.0,
+        "mean_estimate": -0.01,
+        "bias": -0.01,
+        "rmse": 0.1002,
+        "sd_estimate": 0.0999,
+        "mean_se": 0.0989,
+        "se_calibration_ratio": 0.9895,
+        "coverage_95": 0.935,
+        "rejection_rate": 0.065,
+        "diagnostic_detection_rate": null
+      },
+      {
+        "scenario": "wrong_treated_group",
+        "description": "Null effect with the treated labels permuted across units, which tests whether false group assignments create a spurious effect.",
+        "n_replicates": 200,
+        "true_att": 0.0,
+        "mean_estimate": -0.0115,
+        "bias": -0.0115,
+        "rmse": 0.0853,
+        "sd_estimate": 0.0847,
+        "mean_se": 0.0931,
+        "se_calibration_ratio": 1.099,
+        "coverage_95": 0.96,
+        "rejection_rate": 0.04,
+        "diagnostic_detection_rate": null
+      }
+    ]
+  },
+  "notes": [
+    "The data generator and the two-way fixed-effects estimator are separate code paths, and the estimator is the production routine used on the real panel.",
+    "Every replicate draws a fresh noise realization, so the metrics describe repeated-sample behavior rather than one recovery.",
+    "The null scenarios reject near five percent, while the differential-trend failure is detected by the parallel-trend Wald test."
+  ]
+}

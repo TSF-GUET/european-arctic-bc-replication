@@ -1,0 +1,6 @@
+specification,att,n_treated_units,n_control_units,treated_pre,treated_post,control_pre,control_post
+baseline_both_controls,0.6556,167,100,7.771,8.26,9.736,9.57
+control_norwegian_sea_only,0.7098,167,45,7.771,8.26,9.792,9.571
+control_lofoten_only,0.6132,167,55,7.771,8.26,9.693,9.569
+treated_longyear_only,1.1714,102,100,7.178,8.184,9.736,9.57
+treated_north_cape_only,0.2507,65,100,8.239,8.324,9.736,9.57

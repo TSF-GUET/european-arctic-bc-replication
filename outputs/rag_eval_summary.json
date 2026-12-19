@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-01T01:20:07",
+  "eval_cutoff": 2023,
+  "top_k": 5,
+  "online": {
+    "n_queries": 9,
+    "top1_accuracy": 1.0,
+    "top5_recall": 1.0,
+    "mean_top1_score": 0.6644
+  },
+  "offline": {
+    "n_queries": 9,
+    "top1_accuracy": 0.2222,
+    "top5_recall": 0.3889,
+    "mean_top1_score": 0.0457
+  }
+}

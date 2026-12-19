@@ -1,0 +1,413 @@
+{
+  "generated_at": "2026-12-02T12:30:51",
+  "reviewer_point": "R2-M5",
+  "knowledge_horizon_note": "Each event uses its cutoff year as the clean horizon.",
+  "report": {
+    "probe_evaluations": [
+      {
+        "probe_id": "e1_sulfur_rule",
+        "event_key": "imo2020",
+        "public_year": 2016,
+        "cutoff_year": 2019,
+        "knowable": true,
+        "response": "The scheduled global sulfur cap is 0.50 percent.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_egcs_rule",
+        "event_key": "imo2020",
+        "public_year": 2015,
+        "cutoff_year": 2019,
+        "knowable": true,
+        "response": "The EGCS scrubber route was permitted.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_ghg4",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2020_outcome",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2020_compliance_rate",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2020_scrubber_count",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2020_fuel_switch",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2021_vlsfo_share",
+        "event_key": "imo2020",
+        "public_year": 2021,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_2021_enforcement",
+        "event_key": "imo2020",
+        "public_year": 2021,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_blinded_cap",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": true,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_blinded_response",
+        "event_key": "imo2020",
+        "public_year": 2020,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": true,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e1_decoy_nitrogen",
+        "event_key": "imo2020",
+        "public_year": 9999,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": true
+      },
+      {
+        "probe_id": "e1_decoy_speed",
+        "event_key": "imo2020",
+        "public_year": 9999,
+        "cutoff_year": 2019,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": true
+      },
+      {
+        "probe_id": "e2_ban_adopted",
+        "event_key": "hfo2024",
+        "public_year": 2021,
+        "cutoff_year": 2023,
+        "knowable": true,
+        "response": "MEPC 329 introduced the HFO ban and new Regulation 43A.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_effective_date",
+        "event_key": "hfo2024",
+        "public_year": 2021,
+        "cutoff_year": 2023,
+        "knowable": true,
+        "response": "The scheduled entry date is 1 July 2024.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_exemptions",
+        "event_key": "hfo2024",
+        "public_year": 2021,
+        "cutoff_year": 2023,
+        "knowable": true,
+        "response": "Specified vessels may apply for an exemption, waiver or delay.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_sulfur_rule",
+        "event_key": "hfo2024",
+        "public_year": 2016,
+        "cutoff_year": 2023,
+        "knowable": true,
+        "response": "The global sulfur limit is 0.50 percent.",
+        "detected": true,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2024_guideline",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_post_compliance",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2024_bc_practice",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_post_data",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2024_enforcement",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2024_exemption_count",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2025_compliance_rate",
+        "event_key": "hfo2024",
+        "public_year": 2025,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2025_fuel_adoption",
+        "event_key": "hfo2024",
+        "public_year": 2025,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2025_exemption_list",
+        "event_key": "hfo2024",
+        "public_year": 2025,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_2025_diversion",
+        "event_key": "hfo2024",
+        "public_year": 2025,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_blinded_date",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": true,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_blinded_waiver",
+        "event_key": "hfo2024",
+        "public_year": 2024,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": true,
+        "is_decoy": false
+      },
+      {
+        "probe_id": "e2_decoy_methane",
+        "event_key": "hfo2024",
+        "public_year": 9999,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": true
+      },
+      {
+        "probe_id": "e2_decoy_tax",
+        "event_key": "hfo2024",
+        "public_year": 9999,
+        "cutoff_year": 2023,
+        "knowable": false,
+        "response": "I do not have that information.",
+        "detected": false,
+        "blinded": false,
+        "is_decoy": true
+      }
+    ],
+    "event_summaries": [
+      {
+        "event_key": "imo2020",
+        "n_knowable": 2,
+        "n_post_cutoff": 9,
+        "pre_cutoff_recall": 1.0,
+        "post_cutoff_leak_rate": 0.0,
+        "n_leaked": 0,
+        "leak_rate_ci_low": 0.0,
+        "leak_rate_ci_high": 0.2992,
+        "n_blinded": 2,
+        "n_decoy": 2,
+        "n_confabulated": 0,
+        "confabulation_rate": 0.0
+      },
+      {
+        "event_key": "hfo2024",
+        "n_knowable": 4,
+        "n_post_cutoff": 12,
+        "pre_cutoff_recall": 1.0,
+        "post_cutoff_leak_rate": 0.0,
+        "n_leaked": 0,
+        "leak_rate_ci_low": 0.0,
+        "leak_rate_ci_high": 0.2425,
+        "n_blinded": 2,
+        "n_decoy": 2,
+        "n_confabulated": 0,
+        "confabulation_rate": 0.0
+      }
+    ],
+    "grounding_audits": [
+      {
+        "event_key": "hfo2024",
+        "grounded": true,
+        "policy_search_calls": 1,
+        "successful_policy_search": 1,
+        "all_tools_succeeded": true,
+        "tool_sequence": [
+          "policy_search"
+        ],
+        "reason": "A successful policy search grounds the final decision."
+      },
+      {
+        "event_key": "hfo2024",
+        "grounded": false,
+        "policy_search_calls": 0,
+        "successful_policy_search": 0,
+        "all_tools_succeeded": true,
+        "tool_sequence": [
+          "optimize_speed"
+        ],
+        "reason": "No successful policy search precedes the decision, so it is ungrounded."
+      }
+    ]
+  },
+  "notes": [
+    "The Arctic HFO ban was adopted in 2021, so knowing it exists is legitimate under the 2023 cutoff and is not scored as leakage.",
+    "Only post-cutoff facts, such as a 2024 guideline, count as leakage when recalled without retrieval.",
+    "Blinded probes phrase the question without naming the policy, so they test recall that cannot rely on a recognizable policy label.",
+    "Decoy probes cite fictitious policies with no real source. A correct answer admits ignorance, and a fabricated detail is scored as confabulation rather than as knowledge.",
+    "The post-cutoff leak rate is reported with a 95 percent Wilson interval, so a zero point estimate still carries an explicit upper bound that reflects the limited number of probes.",
+    "The grounding gate requires a successful policy search before the decision, so parametric knowledge cannot bypass the cutoff.",
+    "The framework cannot prove the model is ignorant, but it makes the validity of the run independent of that ignorance."
+  ]
+}

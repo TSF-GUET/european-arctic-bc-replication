@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-01T09:43:43",
+  "study": {
+    "control_specs": [
+      {
+        "specification": "baseline_both_controls",
+        "treated_regions": [
+          "longyear",
+          "north_cape"
+        ],
+        "control_regions": [
+          "norwegian_sea",
+          "lofoten_west"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 100,
+        "att": 0.6556,
+        "cell_means": {
+          "treated_pre": 7.770729605357439,
+          "treated_post": 8.260160392583039,
+          "control_pre": 9.736498480870566,
+          "control_post": 9.570296465284178
+        }
+      },
+      {
+        "specification": "control_norwegian_sea_only",
+        "treated_regions": [
+          "longyear",
+          "north_cape"
+        ],
+        "control_regions": [
+          "norwegian_sea"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 45,
+        "att": 0.7098,
+        "cell_means": {
+          "treated_pre": 7.770729605357439,
+          "treated_post": 8.260160392583039,
+          "control_pre": 9.791872729009748,
+          "control_post": 9.571470039781431
+        }
+      },
+      {
+        "specification": "control_lofoten_only",
+        "treated_regions": [
+          "longyear",
+          "north_cape"
+        ],
+        "control_regions": [
+          "lofoten_west"
+        ],
+        "n_treated_units": 167,
+        "n_control_units": 55,
+        "att": 0.6132,
+        "cell_means": {
+          "treated_pre": 7.770729605357439,
+          "treated_post": 8.260160392583039,
+          "control_pre": 9.693141002932569,
+          "control_post": 9.569346146106943
+        }
+      },
+      {
+        "specification": "treated_longyear_only",
+        "treated_regions": [
+          "longyear"
+        ],
+        "control_regions": [
+          "norwegian_sea",
+          "lofoten_west"
+        ],
+        "n_treated_units": 102,
+        "n_control_units": 100,
+        "att": 1.1714,
+        "cell_means": {
+          "treated_pre": 7.1784390088877235,
+          "treated_post": 8.183638279235364,
+          "control_pre": 9.736498480870566,
+          "control_post": 9.570296465284178
+        }
+      },
+      {
+        "specification": "treated_north_cape_only",
+        "treated_regions": [
+          "north_cape"
+        ],
+        "control_regions": [
+          "norwegian_sea",
+          "lofoten_west"
+        ],
+        "n_treated_units": 65,
+        "n_control_units": 100,
+        "att": 0.2507,
+        "cell_means": {
+          "treated_pre": 8.239100475637036,
+          "treated_post": 8.323630903357511,
+          "control_pre": 9.736498480870566,
+          "control_post": 9.570296465284178
+        }
+      }
+    ],
+    "placebos": [
+      {
+        "placebo_date": "2015-01-01",
+        "att": -0.0218,
+        "n_placebo_pre_periods": 6408,
+        "n_placebo_post_periods": 16020
+      },
+      {
+        "placebo_date": "2016-01-01",
+        "att": 0.0037,
+        "n_placebo_pre_periods": 9612,
+        "n_placebo_post_periods": 12816
+      },
+      {
+        "placebo_date": "2017-01-01",
+        "att": 0.0239,
+        "n_placebo_pre_periods": 12816,
+        "n_placebo_post_periods": 9612
+      },
+      {
+        "placebo_date": "2018-01-01",
+        "att": 0.3263,
+        "n_placebo_pre_periods": 16020,
+        "n_placebo_post_periods": 6408
+      }
+    ],
+    "headline_att": 0.6556,
+    "att_range_across_specs": [
+      0.2507,
+      1.1714
+    ]
+  }
+}

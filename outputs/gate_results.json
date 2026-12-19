@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-11-30T22:12:18",
+  "tolerance": 1.0,
+  "synthetic_self_check": {
+    "observed": 2.0,
+    "observed_se": 0.09594930262940954,
+    "simulated": 1.9578905329790608,
+    "scale": 0.09594930262940954,
+    "standardized_discrepancy": 0.4388720487482958,
+    "tolerance": 1.0,
+    "passed": true,
+    "reason": "The standardized discrepancy of 0.439 is within the frozen tolerance of 1.000, so the gate passes."
+  },
+  "real_event_gate": {
+    "observed": 0.6556328028120169,
+    "observed_se": 0.12458468074213334,
+    "simulated": null,
+    "scale": 0.12458468074213334,
+    "standardized_discrepancy": null,
+    "tolerance": 1.0,
+    "passed": false,
+    "reason": "No independent simulated effect is available, so the gate blocks extrapolation by default."
+  }
+}

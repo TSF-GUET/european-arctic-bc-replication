@@ -1,0 +1,19 @@
+embedder,query,expected,top1_doc,top1_score,top1_correct,top5_recall,top5_docs
+online,What is the global sulfur limit and which compliance options are available after 2020?,mepc280,mepc280,0.6084,True,1.0,mepc280|mepc280|mepc280|mepc176|mepc280
+online,State the 0.50 percent mass cap entering into force in January 2020 and the ways to comply.,mepc280,mepc280,0.5027,True,1.0,mepc280|mepc280|mepc280|mepc280|mepc280
+online,Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?,mepc280|mepc259,mepc280,0.6751,True,1.0,mepc280|mepc280|mepc280|mepc176|mepc259
+online,Is heavy fuel oil banned in Arctic waters and which vessels are exempt?,mepc329|mepc329_exemptions,mepc329_exemptions,0.7055,True,1.0,mepc329_exemptions|mepc329_exemptions|mepc329_exemptions|mepc329|mepc329
+online,Which ships receive a waiver or a delay under the Arctic fuel oil prohibition?,mepc329_exemptions|mepc329,mepc329_exemptions,0.651,True,1.0,mepc329_exemptions|mepc329_exemptions|mepc329_exemptions|mepc329|mepc329_exemptions
+online,How is black carbon defined and how should the emissions be measured?,bc_definition,bc_definition,0.7266,True,1.0,bc_definition|bc_definition|bc_definition|bc_definition|bc_definition
+online,What are the 2030 and 2050 greenhouse gas targets for international shipping?,ghg_strategy_2023|ghg_initial_2018,ghg_strategy_2023,0.7173,True,1.0,ghg_strategy_2023|ghg_strategy_2023|ghg_initial_2018|ghg_initial_2018|ghg4
+online,What share of global carbon dioxide did international shipping account for in 2018?,ghg4,ghg4,0.7633,True,1.0,ghg4|ghg_initial_2018|ghg4|ghg_strategy_2023|ghg_strategy_2023
+online,What does the fourth greenhouse gas study provide for emission factors and inventories?,ghg4,ghg4,0.6301,True,1.0,ghg4|ghg4|ghg4|ghg4|ghg4
+offline,What is the global sulfur limit and which compliance options are available after 2020?,mepc280,mepc176,0.0319,False,0.0,mepc176|mepc259|bc_definition|ghg_strategy_2023|ghg4
+offline,State the 0.50 percent mass cap entering into force in January 2020 and the ways to comply.,mepc280,mepc280,0.0525,True,1.0,mepc280|mepc329|ghg4|ghg_initial_2018|mepc329_exemptions
+offline,Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?,mepc280|mepc259,mepc329,0.0544,False,1.0,mepc329|mepc259|ghg_initial_2018|mepc280|bc_definition
+offline,Is heavy fuel oil banned in Arctic waters and which vessels are exempt?,mepc329|mepc329_exemptions,mepc259,0.0463,False,0.0,mepc259|mepc176|bc_definition|mepc176|ghg4
+offline,Which ships receive a waiver or a delay under the Arctic fuel oil prohibition?,mepc329_exemptions|mepc329,mepc329_exemptions,0.0461,True,0.5,mepc329_exemptions|mepc280|ghg_initial_2018|bc_definition|mepc176
+offline,How is black carbon defined and how should the emissions be measured?,bc_definition,ghg_initial_2018,0.0461,False,0.0,ghg_initial_2018|mepc259|mepc329_exemptions|mepc176|mepc259
+offline,What are the 2030 and 2050 greenhouse gas targets for international shipping?,ghg_strategy_2023|ghg_initial_2018,bc_definition,0.0345,False,0.0,bc_definition|mepc280|mepc259|bc_definition|mepc176
+offline,What share of global carbon dioxide did international shipping account for in 2018?,ghg4,ghg_strategy_2023,0.0489,False,0.0,ghg_strategy_2023|bc_definition|mepc329|ghg_strategy_2023|mepc329_exemptions
+offline,What does the fourth greenhouse gas study provide for emission factors and inventories?,ghg4,mepc329,0.0508,False,1.0,mepc329|ghg_strategy_2023|ghg4|bc_definition|mepc176

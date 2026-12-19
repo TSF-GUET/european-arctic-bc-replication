@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-11-30T23:08:13",
+  "n_per_group": 30,
+  "seeds": [
+    2026,
+    2031,
+    2036,
+    2041,
+    2046
+  ],
+  "gate": {
+    "tolerance": 1.0,
+    "observed_delta": 0.6556328028120169,
+    "observed_se": 0.12458468074213344,
+    "mean_delta_sim": 0.006453298545360831,
+    "mean_gate": {
+      "observed": 0.6556328028120169,
+      "observed_se": 0.12458468074213344,
+      "simulated": 0.006453298545360831,
+      "scale": 0.12458468074213344,
+      "standardized_discrepancy": 5.210749029492109,
+      "tolerance": 1.0,
+      "passed": false,
+      "reason": "The standardized discrepancy of 5.211 exceeds the frozen tolerance of 1.000, so the gate blocks."
+    },
+    "seeds_passing": 0,
+    "seeds_total": 5,
+    "per_seed": [
+      {
+        "seed": 2026,
+        "delta_sim": 0.056410813732895804,
+        "standardized_discrepancy": 4.809756588929232,
+        "passed": false,
+        "reason": "The standardized discrepancy of 4.810 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2031,
+        "delta_sim": -0.09099226195182286,
+        "standardized_discrepancy": 5.992912293199285,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.993 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2036,
+        "delta_sim": 0.009452250260761907,
+        "standardized_discrepancy": 5.186677436600135,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.187 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2041,
+        "delta_sim": 0.11869635443408377,
+        "standardized_discrepancy": 4.309811167628942,
+        "passed": false,
+        "reason": "The standardized discrepancy of 4.310 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2046,
+        "delta_sim": -0.06130066374911447,
+        "standardized_discrepancy": 5.754587661102949,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.755 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      }
+    ]
+  }
+}

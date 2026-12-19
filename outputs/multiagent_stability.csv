@@ -1,0 +1,6 @@
+agent_id,archetype,dominant_choice,robustness,choice_counts
+agent_tce,tce_maximizer,HSFO,0.8,"{""HSFO"": 8, ""VLSFO"": 2}"
+agent_risk,risk_averse,VLSFO,0.9,"{""VLSFO"": 9, ""HSFO"": 1}"
+agent_capital,capital_constrained,VLSFO,1.0,"{""VLSFO"": 10}"
+agent_env,environmental,MGO,1.0,"{""MGO"": 10}"
+agent_bc,bc_focused,HSFO,1.0,"{""HSFO"": 10}"

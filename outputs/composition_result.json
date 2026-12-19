@@ -1,0 +1,35 @@
+{
+  "pre_year": 2019,
+  "post_year": 2020,
+  "observed_delta": 0.6556328028120169,
+  "did": -0.0919114868788462,
+  "did_within": 0.03649643660891225,
+  "did_composition": -0.173469194739599,
+  "did_interaction": 0.04506127125184067,
+  "roles": [
+    {
+      "role": "control",
+      "pre_mean": 9.590578111074997,
+      "post_mean": 9.493385994837018,
+      "change": -0.09719211623797896,
+      "within": 0.04055426978259917,
+      "composition": 0.24524714605018794,
+      "interaction": -0.3829935320707648,
+      "n_stayers": 859,
+      "n_entrants": 944,
+      "n_exiters": 1078
+    },
+    {
+      "role": "treated",
+      "pre_mean": 8.366561748098292,
+      "post_mean": 8.177458144981467,
+      "change": -0.18910360311682517,
+      "within": 0.07705070639151142,
+      "composition": 0.07177795131058895,
+      "interaction": -0.33793226081892414,
+      "n_stayers": 772,
+      "n_entrants": 836,
+      "n_exiters": 944
+    }
+  ]
+}

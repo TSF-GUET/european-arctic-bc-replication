@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-12-01T20:22:21",
+  "event_key": "hfo2024",
+  "event_date": "2024-07-01",
+  "cutoff_year": 2023,
+  "tolerance": 1.0,
+  "inference_level": "cell-level clustered (region-aware inference separate)",
+  "panel": {
+    "total_rows": 44589,
+    "n_units": 267,
+    "n_treated_units": 167,
+    "n_control_units": 100,
+    "n_periods": 167,
+    "date_min": "2013-01-31",
+    "date_max": "2026-11-30",
+    "post_rows": 7743,
+    "post_months": 29,
+    "pre_rows": 36846,
+    "pre_months": 138
+  },
+  "observed": {
+    "twfe_spec_a": {
+      "att": 1.016406010340313,
+      "std_error": 0.15411533276464776,
+      "p_value": 4.249697059815859e-11,
+      "ci_low": 0.7143455086561976,
+      "ci_high": 1.3184665120244283,
+      "n_obs": 35980,
+      "n_units": 267,
+      "n_periods": 167,
+      "r_squared": 0.44942572079904886
+    },
+    "twfe_spec_b": {
+      "att": 0.7568202460508957,
+      "std_error": 0.15608399592532654,
+      "p_value": 1.242099058474841e-06,
+      "ci_low": 0.4509012354741591,
+      "ci_high": 1.0627392566276324,
+      "n_obs": 29000,
+      "n_units": 267,
+      "n_periods": 167,
+      "r_squared": 0.4737734619578434
+    },
+    "two_by_two": {
+      "att": 1.1405164320494796,
+      "cell_means": {
+        "treated_pre": 7.866303996277966,
+        "treated_post": 8.719312131859446,
+        "control_pre": 9.703571146791049,
+        "control_post": 9.41606285032305
+      },
+      "borrowed_std_error": 0.15411533276464776
+    }
+  },
+  "simulation": {
+    "scenario": {
+      "name": "03_hfo_ban",
+      "p_hsfo": 450.0,
+      "p_vlsfo": 600.0,
+      "p_mgo": 700.0,
+      "scrubber_day_cost": 2500.0,
+      "bc_tax_per_kg": 0.0,
+      "hfo_compliant": false,
+      "hfo_requires_scrubber": true,
+      "freight_multiplier": 1.0
+    },
+    "n_per_group": 30,
+    "seeds": [
+      2026,
+      2031,
+      2036,
+      2041,
+      2046
+    ],
+    "mean_delta_sim": 1.7603124698455865,
+    "per_seed": [
+      {
+        "seed": 2026,
+        "delta_sim": 1.809918241777023,
+        "treated_pre_speed": 8.131745543317935,
+        "treated_post_speed": 8.07747443957758,
+        "control_pre_speed": 14.219679288301174,
+        "control_post_speed": 12.355489942783796,
+        "fleet_bc_reduction_percent": 54.06912495673634,
+        "fuel_shares_post": {
+          "VLSFO": 1.0
+        }
+      },
+      {
+        "seed": 2031,
+        "delta_sim": 1.6158939732371307,
+        "treated_pre_speed": 8.14760447835351,
+        "treated_post_speed": 7.948634450754969,
+        "control_pre_speed": 13.831291324295357,
+        "control_post_speed": 12.016427323459684,
+        "fleet_bc_reduction_percent": 54.28600129331538,
+        "fuel_shares_post": {
+          "VLSFO": 1.0
+        }
+      },
+      {
+        "seed": 2036,
+        "delta_sim": 1.7535811713295013,
+        "treated_pre_speed": 8.082057268062494,
+        "treated_post_speed": 7.983166656623774,
+        "control_pre_speed": 14.10573735070875,
+        "control_post_speed": 12.25326556794053,
+        "fleet_bc_reduction_percent": 54.37455330047576,
+        "fuel_shares_post": {
+          "VLSFO": 1.0
+        }
+      },
+      {
+        "seed": 2041,
+        "delta_sim": 1.7960355450823844,
+        "treated_pre_speed": 8.122727961699942,
+        "treated_post_speed": 8.075135014818036,
+        "control_pre_speed": 14.067258455009336,
+        "control_post_speed": 12.223629963045045,
+        "fleet_bc_reduction_percent": 54.24992258834329,
+        "fuel_shares_post": {
+          "VLSFO": 1.0
+        }
+      },
+      {
+        "seed": 2046,
+        "delta_sim": 1.826133417801894,
+        "treated_pre_speed": 7.987079550005187,
+        "treated_post_speed": 7.925778886256072,
+        "control_pre_speed": 14.38926356120284,
+        "control_post_speed": 12.501829479651832,
+        "fleet_bc_reduction_percent": 54.59383693449211,
+        "fuel_shares_post": {
+          "VLSFO": 1.0
+        }
+      }
+    ]
+  },
+  "gates": {
+    "spec_a_mean_sim": {
+      "observed": 1.016406010340313,
+      "observed_se": 0.15411533276464776,
+      "simulated": 1.7603124698455865,
+      "scale": 0.15411533276464776,
+      "standardized_discrepancy": 4.826946457308737,
+      "tolerance": 1.0,
+      "passed": false,
+      "reason": "The standardized discrepancy of 4.827 exceeds the frozen tolerance of 1.000, so the gate blocks."
+    },
+    "spec_b_mean_sim": {
+      "observed": 0.7568202460508957,
+      "observed_se": 0.15608399592532654,
+      "simulated": 1.7603124698455865,
+      "scale": 0.15608399592532654,
+      "standardized_discrepancy": 6.429180761586729,
+      "tolerance": 1.0,
+      "passed": false,
+      "reason": "The standardized discrepancy of 6.429 exceeds the frozen tolerance of 1.000, so the gate blocks."
+    },
+    "two_by_two_mean_sim": {
+      "observed": 1.1405164320494796,
+      "observed_se": 0.15411533276464776,
+      "simulated": 1.7603124698455865,
+      "scale": 0.15411533276464776,
+      "standardized_discrepancy": 4.021637735050077,
+      "tolerance": 1.0,
+      "passed": false,
+      "reason": "The standardized discrepancy of 4.022 exceeds the frozen tolerance of 1.000, so the gate blocks."
+    },
+    "per_seed_spec_a": [
+      {
+        "seed": 2026,
+        "delta_sim": 1.809918241777023,
+        "standardized_discrepancy": 5.148820803238939,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.149 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2031,
+        "delta_sim": 1.6158939732371307,
+        "standardized_discrepancy": 3.889865804671793,
+        "passed": false,
+        "reason": "The standardized discrepancy of 3.890 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2036,
+        "delta_sim": 1.7535811713295013,
+        "standardized_discrepancy": 4.783269437019232,
+        "passed": false,
+        "reason": "The standardized discrepancy of 4.783 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2041,
+        "delta_sim": 1.7960355450823844,
+        "standardized_discrepancy": 5.058740884222451,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.059 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      },
+      {
+        "seed": 2046,
+        "delta_sim": 1.826133417801894,
+        "standardized_discrepancy": 5.254035357391273,
+        "passed": false,
+        "reason": "The standardized discrepancy of 5.254 exceeds the frozen tolerance of 1.000, so the gate blocks."
+      }
+    ]
+  },
+  "notes": [
+    "The simulated HFO-ban path models the general fleet with no applicable exemption, while the real ban allows functional and construction-based reliefs and delayed compliance until 2029.",
+    "A positive ATT marks a narrowing of the treated-control speed gap rather than an absolute acceleration.",
+    "The black-carbon figures are conditional outputs under declared literature factors rather than measured emissions."
+  ]
+}

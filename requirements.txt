@@ -1,0 +1,23 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+pydantic>=2.0
+statsmodels>=0.15
+openai>=1.0
+httpx>=0.27
+qdrant-client>=1.10
+pdfplumber>=0.10
+pypdf>=4.0
+matplotlib>=3.7   # HAIS request map rendered by hais_request_kit.py
+
+# Optional packages for real-data ingestion (not needed for tests or offline demos):
+# netCDF4>=1.6    # read NSIDC sea-ice NetCDF files and write ERA5 subsets
+# cdsapi>=0.7.7   # slower CDS fallback for ERA5 (USE_ARCO = False)
+# Fast, anonymous Google Cloud ARCO ERA5 backend (default USE_ARCO = True):
+# xarray>=2024.7
+# zarr>=2.18,<3   # zarr 3 requires numpy 2, so keep the 2.x line here
+# fsspec>=2024.2
+# aiohttp>=3.9    # async HTTPS reads used by fsspec
+# pyproj>=3.4     # NSIDC x/y projection to lat/lon for grid alignment
+# pyarrow>=14       # read HAIS/AIS Parquet; use pyarrow==18.0.0 on Python 3.13
+                    # (numpy has been optional since pyarrow 18, so no numpy 2 forced)

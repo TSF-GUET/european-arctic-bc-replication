@@ -1,0 +1,403 @@
+{
+  "generated_at": "2026-12-01T20:39:55",
+  "tolerances": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "events": {
+    "imo2020": {
+      "event_key": "imo2020",
+      "event_date": "2020-01-01",
+      "observed_att": 0.5783959729627144,
+      "simulation": {
+        "scenario": {
+          "name": "02_imo2020_sulfur_cap",
+          "p_hsfo": 450.0,
+          "p_vlsfo": 600.0,
+          "p_mgo": 700.0,
+          "scrubber_day_cost": 2500.0,
+          "bc_tax_per_kg": 0.0,
+          "hfo_compliant": true,
+          "hfo_requires_scrubber": true,
+          "freight_multiplier": 1.0
+        },
+        "mean_delta_sim": 0.006453298545360831,
+        "per_seed": [
+          {
+            "seed": 2026,
+            "delta_sim": 0.056410813732895804
+          },
+          {
+            "seed": 2031,
+            "delta_sim": -0.09099226195182286
+          },
+          {
+            "seed": 2036,
+            "delta_sim": 0.009452250260761907
+          },
+          {
+            "seed": 2041,
+            "delta_sim": 0.11869635443408377
+          },
+          {
+            "seed": 2046,
+            "delta_sim": -0.06130066374911447
+          }
+        ]
+      },
+      "scales": {
+        "cell_clustered_se": {
+          "scale": 0.11801583717217871,
+          "discrepancy": 4.846321376197333,
+          "gate_tolerance_one": {
+            "observed": 0.5783959729627144,
+            "observed_se": 0.11801583717217871,
+            "simulated": 0.006453298545360831,
+            "scale": 0.11801583717217871,
+            "standardized_discrepancy": 4.846321376197333,
+            "tolerance": 1.0,
+            "passed": false,
+            "reason": "The standardized discrepancy of 4.846 exceeds the frozen tolerance of 1.000, so the gate blocks."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": false
+            },
+            {
+              "tolerance": 1.5,
+              "passed": false
+            },
+            {
+              "tolerance": 2.0,
+              "passed": false
+            },
+            {
+              "tolerance": 2.5,
+              "passed": false
+            },
+            {
+              "tolerance": 3.0,
+              "passed": false
+            }
+          ]
+        },
+        "region_clustered_se": {
+          "scale": 0.28294850950242556,
+          "discrepancy": 2.021366627529277,
+          "gate_tolerance_one": {
+            "observed": 0.5783959729627144,
+            "observed_se": 0.28294850950242556,
+            "simulated": 0.006453298545360831,
+            "scale": 0.28294850950242556,
+            "standardized_discrepancy": 2.021366627529277,
+            "tolerance": 1.0,
+            "passed": false,
+            "reason": "The standardized discrepancy of 2.021 exceeds the frozen tolerance of 1.000, so the gate blocks."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": false
+            },
+            {
+              "tolerance": 1.5,
+              "passed": false
+            },
+            {
+              "tolerance": 2.0,
+              "passed": false
+            },
+            {
+              "tolerance": 2.5,
+              "passed": true
+            },
+            {
+              "tolerance": 3.0,
+              "passed": true
+            }
+          ]
+        },
+        "absolute_observed_effect": {
+          "scale": 0.5783959729627144,
+          "discrepancy": 0.9888427671577568,
+          "gate_tolerance_one": {
+            "observed": 0.5783959729627144,
+            "observed_se": null,
+            "simulated": 0.006453298545360831,
+            "scale": 0.5783959729627144,
+            "standardized_discrepancy": 0.9888427671577568,
+            "tolerance": 1.0,
+            "passed": true,
+            "reason": "The standardized discrepancy of 0.989 is within the frozen tolerance of 1.000, so the gate passes."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": true
+            },
+            {
+              "tolerance": 1.5,
+              "passed": true
+            },
+            {
+              "tolerance": 2.0,
+              "passed": true
+            },
+            {
+              "tolerance": 2.5,
+              "passed": true
+            },
+            {
+              "tolerance": 3.0,
+              "passed": true
+            }
+          ]
+        }
+      },
+      "per_seed_region_clustered_se": [
+        {
+          "seed": 2026,
+          "delta_sim": 0.056410813732895804,
+          "discrepancy": 1.8448061809823526,
+          "passed": false
+        },
+        {
+          "seed": 2031,
+          "delta_sim": -0.09099226195182286,
+          "discrepancy": 2.3657598907012405,
+          "passed": false
+        },
+        {
+          "seed": 2036,
+          "delta_sim": 0.009452250260761907,
+          "discrepancy": 2.010767696576522,
+          "passed": false
+        },
+        {
+          "seed": 2041,
+          "delta_sim": 0.11869635443408377,
+          "discrepancy": 1.6246758794984564,
+          "passed": false
+        },
+        {
+          "seed": 2046,
+          "delta_sim": -0.06130066374911447,
+          "discrepancy": 2.2608234898878132,
+          "passed": false
+        }
+      ]
+    },
+    "hfo2024": {
+      "event_key": "hfo2024",
+      "event_date": "2024-07-01",
+      "observed_att": 1.016406010340313,
+      "simulation": {
+        "scenario": {
+          "name": "03_hfo_ban",
+          "p_hsfo": 450.0,
+          "p_vlsfo": 600.0,
+          "p_mgo": 700.0,
+          "scrubber_day_cost": 2500.0,
+          "bc_tax_per_kg": 0.0,
+          "hfo_compliant": false,
+          "hfo_requires_scrubber": true,
+          "freight_multiplier": 1.0
+        },
+        "mean_delta_sim": 1.7603124698455865,
+        "per_seed": [
+          {
+            "seed": 2026,
+            "delta_sim": 1.809918241777023
+          },
+          {
+            "seed": 2031,
+            "delta_sim": 1.6158939732371307
+          },
+          {
+            "seed": 2036,
+            "delta_sim": 1.7535811713295013
+          },
+          {
+            "seed": 2041,
+            "delta_sim": 1.7960355450823844
+          },
+          {
+            "seed": 2046,
+            "delta_sim": 1.826133417801894
+          }
+        ]
+      },
+      "scales": {
+        "cell_clustered_se": {
+          "scale": 0.15411533276464776,
+          "discrepancy": 4.826946457308737,
+          "gate_tolerance_one": {
+            "observed": 1.016406010340313,
+            "observed_se": 0.15411533276464776,
+            "simulated": 1.7603124698455865,
+            "scale": 0.15411533276464776,
+            "standardized_discrepancy": 4.826946457308737,
+            "tolerance": 1.0,
+            "passed": false,
+            "reason": "The standardized discrepancy of 4.827 exceeds the frozen tolerance of 1.000, so the gate blocks."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": false
+            },
+            {
+              "tolerance": 1.5,
+              "passed": false
+            },
+            {
+              "tolerance": 2.0,
+              "passed": false
+            },
+            {
+              "tolerance": 2.5,
+              "passed": false
+            },
+            {
+              "tolerance": 3.0,
+              "passed": false
+            }
+          ]
+        },
+        "region_clustered_se": {
+          "scale": 0.34842321220537387,
+          "discrepancy": 2.135065728820578,
+          "gate_tolerance_one": {
+            "observed": 1.016406010340313,
+            "observed_se": 0.34842321220537387,
+            "simulated": 1.7603124698455865,
+            "scale": 0.34842321220537387,
+            "standardized_discrepancy": 2.135065728820578,
+            "tolerance": 1.0,
+            "passed": false,
+            "reason": "The standardized discrepancy of 2.135 exceeds the frozen tolerance of 1.000, so the gate blocks."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": false
+            },
+            {
+              "tolerance": 1.5,
+              "passed": false
+            },
+            {
+              "tolerance": 2.0,
+              "passed": false
+            },
+            {
+              "tolerance": 2.5,
+              "passed": true
+            },
+            {
+              "tolerance": 3.0,
+              "passed": true
+            }
+          ]
+        },
+        "absolute_observed_effect": {
+          "scale": 1.016406010340313,
+          "discrepancy": 0.7318989182838449,
+          "gate_tolerance_one": {
+            "observed": 1.016406010340313,
+            "observed_se": null,
+            "simulated": 1.7603124698455865,
+            "scale": 1.016406010340313,
+            "standardized_discrepancy": 0.7318989182838449,
+            "tolerance": 1.0,
+            "passed": true,
+            "reason": "The standardized discrepancy of 0.732 is within the frozen tolerance of 1.000, so the gate passes."
+          },
+          "sensitivity": [
+            {
+              "tolerance": 0.5,
+              "passed": false
+            },
+            {
+              "tolerance": 1.0,
+              "passed": true
+            },
+            {
+              "tolerance": 1.5,
+              "passed": true
+            },
+            {
+              "tolerance": 2.0,
+              "passed": true
+            },
+            {
+              "tolerance": 2.5,
+              "passed": true
+            },
+            {
+              "tolerance": 3.0,
+              "passed": true
+            }
+          ]
+        }
+      },
+      "per_seed_region_clustered_se": [
+        {
+          "seed": 2026,
+          "delta_sim": 1.809918241777023,
+          "discrepancy": 2.2774379078078866,
+          "passed": false
+        },
+        {
+          "seed": 2031,
+          "delta_sim": 1.6158939732371307,
+          "discrepancy": 1.7205741233550673,
+          "passed": false
+        },
+        {
+          "seed": 2036,
+          "delta_sim": 1.7535811713295013,
+          "discrepancy": 2.1157464117363953,
+          "passed": false
+        },
+        {
+          "seed": 2041,
+          "delta_sim": 1.7960355450823844,
+          "discrepancy": 2.2375935570059786,
+          "passed": false
+        },
+        {
+          "seed": 2046,
+          "delta_sim": 1.826133417801894,
+          "discrepancy": 2.3239766441975656,
+          "passed": false
+        }
+      ]
+    }
+  }
+}

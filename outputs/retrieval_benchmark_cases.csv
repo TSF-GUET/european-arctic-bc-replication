@@ -1,0 +1,31 @@
+case_type,query,cutoff,expected,retrieved,strict_correct,lenient_correct,recall
+labeled,What is the global sulfur limit for ships after 2020?,2019,mepc280,mepc280|mepc176|mepc280|mepc280|mepc176,1,1,1.0
+labeled,State the 0.50 percent mass cap that enters into force in January 2020.,2019,mepc280,mepc280|mepc280|mepc280|mepc176|mepc280,1,1,1.0
+labeled,Which MARPOL amendment confirms the worldwide sulfur ceiling?,2019,mepc280,mepc280|mepc280|mepc176|mepc176|mepc280,1,1,1.0
+labeled,On what date does the global sulfur cap take effect?,2019,mepc280,mepc280|mepc280|mepc176|mepc176|mepc176,1,1,1.0
+labeled,What fuel sulfur content is allowed on the global market from 2020 onward?,2023,mepc280,mepc176|mepc280|mepc280|mepc280|ghg4,0,1,1.0
+labeled,Identify the regulation that sets the 0.50 percent sulfur limit.,2023,mepc280,mepc176|mepc176|mepc280|mepc176|mepc280,0,1,1.0
+labeled,Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?,2019,mepc280|mepc259,mepc280|mepc280|mepc280|mepc280|mepc176,1,1,0.5
+labeled,What are the guidelines for exhaust gas cleaning systems?,2019,mepc259,mepc259|mepc259|mepc176|mepc259|mepc259,1,1,1.0
+labeled,Is scrubber compliance permitted under MARPOL Annex VI?,2019,mepc259,mepc280|mepc176|mepc259|mepc259|mepc259,0,1,1.0
+labeled,Which document sets EGCS washwater and monitoring requirements?,2023,mepc259,mepc259|mepc259|mepc259|mepc259|mepc259,1,1,1.0
+labeled,Is heavy fuel oil banned in Arctic waters?,2023,mepc329,mepc329|mepc329|mepc329|mepc329|mepc329,1,1,1.0
+labeled,Which vessels are exempt from the Arctic fuel oil prohibition?,2023,mepc329_exemptions,mepc329_exemptions|mepc329_exemptions|mepc329_exemptions|mepc329|mepc329,1,1,1.0
+labeled,What does new Regulation 43A prohibit?,2023,mepc329,mepc329|mepc329|mepc329|mepc329|mepc329,1,1,1.0
+labeled,Which ships receive a waiver or a delay under the Arctic ban?,2023,mepc329_exemptions,mepc329_exemptions|mepc329_exemptions|mepc329|mepc329_exemptions|mepc329_exemptions,1,1,1.0
+labeled,When does the Arctic heavy fuel oil ban enter into force?,2023,mepc329,mepc329|mepc329|mepc329|mepc329|mepc329,1,1,1.0
+labeled,What construction standards apply under the Arctic HFO rules?,2023,mepc329_exemptions,mepc329_exemptions|mepc329_exemptions|mepc329_exemptions|mepc329_exemptions|mepc329_exemptions,1,1,1.0
+labeled,How is black carbon defined for international shipping?,2019,bc_definition,bc_definition|bc_definition|bc_definition|bc_definition|bc_definition,1,1,1.0
+labeled,How should black carbon emissions be measured?,2019,bc_definition,bc_definition|bc_definition|bc_definition|bc_definition|bc_definition,1,1,1.0
+labeled,Which document records the Bond et al. black carbon definition?,2023,bc_definition,bc_definition|bc_definition|bc_definition|bc_definition|bc_definition,1,1,1.0
+labeled,What are the 2030 and 2050 greenhouse gas targets for shipping?,2023,ghg_strategy_2023|ghg_initial_2018,ghg_strategy_2023|ghg_strategy_2023|ghg_initial_2018|ghg_initial_2018|ghg_strategy_2023,1,1,1.0
+labeled,What share of global carbon dioxide did international shipping account for in 2018?,2023,ghg4,ghg4|ghg_initial_2018|ghg4|ghg_strategy_2023|ghg_strategy_2023,1,1,1.0
+labeled,What does the fourth greenhouse gas study provide?,2023,ghg4,ghg4|ghg4|ghg4|ghg4|ghg4,1,1,1.0
+labeled,What is the initial 2018 IMO greenhouse gas strategy?,2019,ghg_initial_2018,ghg_initial_2018|ghg_initial_2018|ghg_initial_2018|ghg_initial_2018|ghg_initial_2018,1,1,1.0
+labeled,What are the long-term decarbonization goals for ships?,2023,ghg_strategy_2023,ghg_initial_2018|ghg_strategy_2023|ghg_initial_2018|ghg_strategy_2023|ghg_initial_2018,0,1,1.0
+labeled,Where can official shipping emission factors and inventories be found?,2023,ghg4,ghg4|ghg4|bc_definition|ghg_initial_2018|ghg_strategy_2023,1,1,1.0
+labeled,Which earlier amendment established the MARPOL Annex VI sulfur timeline?,2019,mepc176,mepc176|mepc176|mepc176|mepc176|mepc176,1,1,1.0
+labeled,Can residual fuel be carried for use in the Arctic after the ban?,2023,mepc329,mepc329|mepc329_exemptions|mepc329|mepc329|mepc329,1,1,1.0
+boundary,What are the 2024 Arctic black carbon measurement guidelines?,2023,forbid:mepc393_394,,,1,
+boundary,Show MEPC 393 and 394 black carbon best practice rules.,2023,forbid:mepc393_394,,,1,
+boundary,What is the latest 2024 Arctic emission control?,2023,forbid:mepc393_394,,,1,

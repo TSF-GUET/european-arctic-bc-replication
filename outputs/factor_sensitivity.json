@@ -1,0 +1,207 @@
+{
+  "speed": 12.705,
+  "one_axis_rows": [
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.6,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 133.1158,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.65,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 118.2905,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.7,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 103.4652,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.75,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 88.6399,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.8,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.85,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 58.9894,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.9,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 44.1641,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "scrubber_removal",
+      "value": 0.95,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 29.3388,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.4,
+      "baseline_hfo": 226.3034,
+      "scrubbed_hfo": 56.8715,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.45,
+      "baseline_hfo": 252.7771,
+      "scrubbed_hfo": 62.1662,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.5,
+      "baseline_hfo": 279.2509,
+      "scrubbed_hfo": 67.461,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.55,
+      "baseline_hfo": 305.7246,
+      "scrubbed_hfo": 72.7557,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.6,
+      "baseline_hfo": 332.1984,
+      "scrubbed_hfo": 78.0504,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.65,
+      "baseline_hfo": 358.6721,
+      "scrubbed_hfo": 83.3452,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.7,
+      "baseline_hfo": 385.1459,
+      "scrubbed_hfo": 88.6399,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.75,
+      "baseline_hfo": 411.6196,
+      "scrubbed_hfo": 93.9347,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_residual",
+      "value": 0.8,
+      "baseline_hfo": 438.0933,
+      "scrubbed_hfo": 99.2294,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.2,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 120.4084
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.25,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 146.8822
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.3,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 173.3559
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.35,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 199.8297
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.4,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 226.3034
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.45,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 252.7771
+    },
+    {
+      "parameter": "ef_main_distillate",
+      "value": 0.5,
+      "baseline_hfo": 311.0194,
+      "scrubbed_hfo": 73.8146,
+      "vlsfo": 279.2509
+    }
+  ],
+  "scenario_envelopes": [
+    {
+      "scenario": "baseline_hfo",
+      "default_bc": 311.0194,
+      "bc_low": 226.3034,
+      "bc_high": 438.0933
+    },
+    {
+      "scenario": "scrubbed_hfo",
+      "default_bc": 73.8146,
+      "bc_low": 29.3388,
+      "bc_high": 133.1158
+    },
+    {
+      "scenario": "vlsfo",
+      "default_bc": 173.3559,
+      "bc_low": 120.4084,
+      "bc_high": 279.2509
+    }
+  ],
+  "reduction_ranges": [
+    {
+      "comparison": "scrubbed HFO vs baseline",
+      "default_percent": 76.2669,
+      "percent_low": 57.2001,
+      "percent_high": 90.5669
+    },
+    {
+      "comparison": "VLSFO vs baseline",
+      "default_percent": 44.262,
+      "percent_low": 10.2143,
+      "percent_high": 61.2859
+    }
+  ]
+}

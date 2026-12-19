@@ -1,0 +1,10 @@
+# Local secrets — never commit or share
+.env
+
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local embedded vector store
+data/qdrant/

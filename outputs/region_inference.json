@@ -1,0 +1,242 @@
+{
+  "generated_at": "2026-12-01T20:33:15",
+  "webb_rep": 9999,
+  "events": {
+    "imo2020": {
+      "event_key": "imo2020",
+      "event_date": "2020-01-01",
+      "n_regions": 4,
+      "n_obs": 35980,
+      "n_units": 267,
+      "n_periods": 167,
+      "region_unit_counts": {
+        "lofoten_west": 9109,
+        "longyear": 8779,
+        "north_cape": 10838,
+        "norwegian_sea": 7254
+      },
+      "observed_att": 0.5783959729627144,
+      "region_crve": {
+        "att": 0.578395972962742,
+        "region_se": 0.28294850950242556,
+        "p_value": 0.04093636546521038,
+        "ci_low": 0.023827084858698666,
+        "ci_high": 1.1329648610667853,
+        "n_clusters": 4
+      },
+      "wild_cluster_bootstrap": {
+        "rademacher": {
+          "kind": "rademacher",
+          "n_sign_vectors": 16,
+          "p_value": 0.25,
+          "bootstrap_att": [
+            -0.5783959729627145,
+            -0.2358961960333699,
+            -0.6313148201312481,
+            -0.28881504320190327,
+            -0.020454402901864014,
+            0.3220453740274805,
+            -0.07337325007039754,
+            0.2691265268589471,
+            -0.26912652685894717,
+            0.0733732500703974,
+            -0.32204537402748057,
+            0.020454402901863976,
+            0.2888150432019033,
+            0.6313148201312481,
+            0.23589619603336984,
+            0.5783959729627144
+          ]
+        },
+        "webb6": {
+          "kind": "webb6",
+          "n_rep": 9999,
+          "seed": 20240701,
+          "p_value": 0.1452,
+          "bootstrap_att_mean": 0.0033127820640871807,
+          "bootstrap_att_std": 0.3640869881301764
+        }
+      },
+      "region_randomization": {
+        "n_combinations": 6,
+        "minimum_two_sided_p": 0.1667,
+        "observed_att": 0.5783959729627144,
+        "p_value": 0.3333333333333333,
+        "per_assignment": [
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "longyear"
+            ],
+            "att": 0.37554825930090663,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "north_cape"
+            ],
+            "att": -0.34825346490098635,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "norwegian_sea"
+            ],
+            "att": -0.5783959729627145,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "longyear",
+              "north_cape"
+            ],
+            "att": 0.5783959729627144,
+            "is_observed": true
+          },
+          {
+            "treated_regions": [
+              "longyear",
+              "norwegian_sea"
+            ],
+            "att": 0.3482534649009864,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "north_cape",
+              "norwegian_sea"
+            ],
+            "att": -0.3755482593009066,
+            "is_observed": false
+          }
+        ]
+      },
+      "cell_level_reference": {
+        "att": 0.578395972962742,
+        "cell_se": 0.11801583717217871,
+        "p_value": 9.534859633592392e-07,
+        "n_clusters": 267
+      }
+    },
+    "hfo2024": {
+      "event_key": "hfo2024",
+      "event_date": "2024-07-01",
+      "n_regions": 4,
+      "n_obs": 35980,
+      "n_units": 267,
+      "n_periods": 167,
+      "region_unit_counts": {
+        "lofoten_west": 9109,
+        "longyear": 8779,
+        "north_cape": 10838,
+        "norwegian_sea": 7254
+      },
+      "observed_att": 1.016406010340313,
+      "region_crve": {
+        "att": 1.016406010340313,
+        "region_se": 0.34842321220537387,
+        "p_value": 0.0035323532734922057,
+        "ci_low": 0.3335090630400236,
+        "ci_high": 1.6993029576406022,
+        "n_clusters": 4
+      },
+      "wild_cluster_bootstrap": {
+        "rademacher": {
+          "kind": "rademacher",
+          "n_sign_vectors": 16,
+          "p_value": 0.125,
+          "bootstrap_att": [
+            -1.016406010340313,
+            -0.3561308377311034,
+            -0.8968804883895773,
+            -0.23660531578036767,
+            -0.22496438640620564,
+            0.435310786203004,
+            -0.10543886445546997,
+            0.5548363081537397,
+            -0.5548363081537399,
+            0.10543886445546975,
+            -0.435310786203004,
+            0.22496438640620564,
+            0.2366053157803676,
+            0.8968804883895771,
+            0.3561308377311034,
+            1.016406010340313
+          ]
+        },
+        "webb6": {
+          "kind": "webb6",
+          "n_rep": 9999,
+          "seed": 20240701,
+          "p_value": 0.0735,
+          "bootstrap_att_mean": 0.0038661063413505605,
+          "bootstrap_att_std": 0.5703300151980567
+        }
+      },
+      "region_randomization": {
+        "n_combinations": 6,
+        "minimum_two_sided_p": 0.1667,
+        "observed_att": 1.016406010340313,
+        "p_value": 0.16666666666666666,
+        "per_assignment": [
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "longyear"
+            ],
+            "att": 0.5213907463225205,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "north_cape"
+            ],
+            "att": -0.3420590241608719,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "lofoten_west",
+              "norwegian_sea"
+            ],
+            "att": -1.0164060103403127,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "longyear",
+              "north_cape"
+            ],
+            "att": 1.016406010340313,
+            "is_observed": true
+          },
+          {
+            "treated_regions": [
+              "longyear",
+              "norwegian_sea"
+            ],
+            "att": 0.34205902416087197,
+            "is_observed": false
+          },
+          {
+            "treated_regions": [
+              "north_cape",
+              "norwegian_sea"
+            ],
+            "att": -0.5213907463225204,
+            "is_observed": false
+          }
+        ]
+      },
+      "cell_level_reference": {
+        "att": 1.016406010340313,
+        "cell_se": 0.15411533276464776,
+        "p_value": 4.249697059815859e-11,
+        "n_clusters": 267
+      }
+    }
+  }
+}

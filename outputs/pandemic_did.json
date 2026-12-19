@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-01T21:45:49",
+  "reviewer_point": "R1-C4",
+  "report": {
+    "sulfur_date": "2020-01-01",
+    "pandemic_window": [
+      "2020-03-01",
+      "2021-12-31"
+    ],
+    "pre_pandemic_multi_baseline": {
+      "specification": "pre_pandemic_multi_baseline",
+      "coefficient": "sulfur",
+      "att": -0.1198,
+      "std_error": 0.3732,
+      "p_value": 0.7483,
+      "ci_low": -0.8512,
+      "ci_high": 0.6117,
+      "n_obs": 1635
+    },
+    "pre_pandemic_2019_only": {
+      "specification": "pre_pandemic_2019_only",
+      "coefficient": "sulfur",
+      "att": -1.044,
+      "std_error": 0.5941,
+      "p_value": 0.0789,
+      "ci_low": -2.2083,
+      "ci_high": 0.1204,
+      "n_obs": 828
+    },
+    "exclude_pandemic_window": {
+      "specification": "exclude_pandemic_window",
+      "coefficient": "sulfur",
+      "att": 0.5382,
+      "std_error": 0.1284,
+      "p_value": 0.0,
+      "ci_low": 0.2866,
+      "ci_high": 0.7899,
+      "n_obs": 31140
+    },
+    "interaction_sulfur": {
+      "specification": "interaction_model",
+      "coefficient": "sulfur",
+      "att": 0.5404,
+      "std_error": 0.1286,
+      "p_value": 0.0,
+      "ci_low": 0.2884,
+      "ci_high": 0.7924,
+      "n_obs": 35980
+    },
+    "interaction_pandemic": {
+      "specification": "interaction_model",
+      "coefficient": "pandemic",
+      "att": 0.1419,
+      "std_error": 0.1229,
+      "p_value": 0.2484,
+      "ci_low": -0.099,
+      "ci_high": 0.3828,
+      "n_obs": 35980
+    }
+  },
+  "notes": [
+    "The pre-pandemic window of January-February 2020 isolates the cap before the regional COVID-19 shock arrived.",
+    "A positive ATT marks a narrowing of the treated-control speed gap rather than an absolute acceleration.",
+    "The pooled association survives pandemic exclusion, yet the pre-pandemic window shows no immediate positive effect."
+  ]
+}

@@ -1,0 +1,2499 @@
+{
+  "generated_at": "2026-12-01T01:29:06",
+  "seeds": [
+    2026,
+    2031,
+    2036,
+    2041,
+    2046,
+    2051,
+    2056,
+    2061,
+    2066,
+    2071
+  ],
+  "study": {
+    "seeds": [
+      2026,
+      2031,
+      2036,
+      2041,
+      2046,
+      2051,
+      2056,
+      2061,
+      2066,
+      2071
+    ],
+    "per_seed": [
+      {
+        "seed": 2026,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.677672164221645,
+            "tce_per_day": 28420.5305935327,
+            "total_bc_kg": 91.18355624739243,
+            "chosen_utility": 28420.5305935327,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 589.4862905321029,
+                "requires_scrubber": false,
+                "speed": 13.14495300031635,
+                "tce_per_day": 27822.257513104098,
+                "total_bc_kg": 183.29622608922847,
+                "fuel_cost": 353699.7390632408,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 353699.7390632408
+              },
+              {
+                "fuel": "MGO",
+                "price": 686.8981282160127,
+                "requires_scrubber": false,
+                "speed": 12.221214152561428,
+                "tce_per_day": 25892.304143358782,
+                "total_bc_kg": 161.07576637400007,
+                "fuel_cost": 360784.1655966361,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 360784.1655966361
+              },
+              {
+                "fuel": "HSFO",
+                "price": 467.23395800506177,
+                "requires_scrubber": true,
+                "speed": 14.677672164221645,
+                "tce_per_day": 28420.5305935327,
+                "total_bc_kg": 91.18355624739243,
+                "fuel_cost": 344367.46633893857,
+                "scrubber_cost": 62468.97780498315,
+                "all_in_cost": 406836.4441439217
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 13.14495300031635,
+            "tce_per_day": 27822.257513104098,
+            "total_bc_kg": 183.29622608922847,
+            "chosen_utility": 27822.257513104098,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 589.4862905321029,
+                "requires_scrubber": false,
+                "speed": 13.14495300031635,
+                "tce_per_day": 27822.257513104098,
+                "total_bc_kg": 183.29622608922847,
+                "fuel_cost": 353699.7390632408,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 353699.7390632408
+              },
+              {
+                "fuel": "MGO",
+                "price": 686.8981282160127,
+                "requires_scrubber": false,
+                "speed": 12.221214152561428,
+                "tce_per_day": 25892.304143358782,
+                "total_bc_kg": 161.07576637400007,
+                "fuel_cost": 360784.1655966361,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 360784.1655966361
+              },
+              {
+                "fuel": "HSFO",
+                "price": 467.23395800506177,
+                "requires_scrubber": true,
+                "speed": 14.677672164221645,
+                "tce_per_day": 28420.5305935327,
+                "total_bc_kg": 91.18355624739243,
+                "fuel_cost": 344367.46633893857,
+                "scrubber_cost": 62468.97780498315,
+                "all_in_cost": 406836.4441439217
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 13.14495300031635,
+            "tce_per_day": 27822.257513104098,
+            "total_bc_kg": 183.29622608922847,
+            "chosen_utility": 27822.257513104098,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 589.4862905321029,
+                "requires_scrubber": false,
+                "speed": 13.14495300031635,
+                "tce_per_day": 27822.257513104098,
+                "total_bc_kg": 183.29622608922847,
+                "fuel_cost": 353699.7390632408,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 353699.7390632408
+              },
+              {
+                "fuel": "MGO",
+                "price": 686.8981282160127,
+                "requires_scrubber": false,
+                "speed": 12.221214152561428,
+                "tce_per_day": 25892.304143358782,
+                "total_bc_kg": 161.07576637400007,
+                "fuel_cost": 360784.1655966361,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 360784.1655966361
+              },
+              {
+                "fuel": "HSFO",
+                "price": 467.23395800506177,
+                "requires_scrubber": true,
+                "speed": 14.677672164221645,
+                "tce_per_day": 28420.5305935327,
+                "total_bc_kg": 91.18355624739243,
+                "fuel_cost": 344367.46633893857,
+                "scrubber_cost": 62468.97780498315,
+                "all_in_cost": 406836.4441439217
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 12.221214152561428,
+            "tce_per_day": 25892.304143358782,
+            "total_bc_kg": 161.07576637400007,
+            "chosen_utility": 1730.939187258773,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 589.4862905321029,
+                "requires_scrubber": false,
+                "speed": 13.14495300031635,
+                "tce_per_day": 27822.257513104098,
+                "total_bc_kg": 183.29622608922847,
+                "fuel_cost": 353699.7390632408,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 353699.7390632408
+              },
+              {
+                "fuel": "MGO",
+                "price": 686.8981282160127,
+                "requires_scrubber": false,
+                "speed": 12.221214152561428,
+                "tce_per_day": 25892.304143358782,
+                "total_bc_kg": 161.07576637400007,
+                "fuel_cost": 360784.1655966361,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 360784.1655966361
+              },
+              {
+                "fuel": "HSFO",
+                "price": 467.23395800506177,
+                "requires_scrubber": true,
+                "speed": 14.677672164221645,
+                "tce_per_day": 28420.5305935327,
+                "total_bc_kg": 91.18355624739243,
+                "fuel_cost": 344367.46633893857,
+                "scrubber_cost": 62468.97780498315,
+                "all_in_cost": 406836.4441439217
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.677672164221645,
+            "tce_per_day": 28420.5305935327,
+            "total_bc_kg": 91.18355624739243,
+            "chosen_utility": 14742.997156423837,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 589.4862905321029,
+                "requires_scrubber": false,
+                "speed": 13.14495300031635,
+                "tce_per_day": 27822.257513104098,
+                "total_bc_kg": 183.29622608922847,
+                "fuel_cost": 353699.7390632408,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 353699.7390632408
+              },
+              {
+                "fuel": "MGO",
+                "price": 686.8981282160127,
+                "requires_scrubber": false,
+                "speed": 12.221214152561428,
+                "tce_per_day": 25892.304143358782,
+                "total_bc_kg": 161.07576637400007,
+                "fuel_cost": 360784.1655966361,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 360784.1655966361
+              },
+              {
+                "fuel": "HSFO",
+                "price": 467.23395800506177,
+                "requires_scrubber": true,
+                "speed": 14.677672164221645,
+                "tce_per_day": 28420.5305935327,
+                "total_bc_kg": 91.18355624739243,
+                "fuel_cost": 344367.46633893857,
+                "scrubber_cost": 62468.97780498315,
+                "all_in_cost": 406836.4441439217
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 27675.576071326475,
+          "mean_bc_kg": 142.00706620944837
+        }
+      },
+      {
+        "seed": 2031,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.455838630865237,
+            "tce_per_day": 23806.045711325212,
+            "total_bc_kg": 92.84694903628005,
+            "chosen_utility": 23806.045711325212,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 587.1706871047292,
+                "requires_scrubber": false,
+                "speed": 12.725312953843394,
+                "tce_per_day": 23215.938939475964,
+                "total_bc_kg": 179.92873304764052,
+                "fuel_cost": 344879.97189668944,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 344879.97189668944
+              },
+              {
+                "fuel": "MGO",
+                "price": 729.028460511745,
+                "requires_scrubber": false,
+                "speed": 11.471230362450658,
+                "tce_per_day": 20881.00111310722,
+                "total_bc_kg": 150.4186045067114,
+                "fuel_cost": 355627.9549613059,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 355627.9549613059
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.5103220897536,
+                "requires_scrubber": true,
+                "speed": 14.455838630865237,
+                "tce_per_day": 23806.045711325212,
+                "total_bc_kg": 92.84694903628005,
+                "fuel_cost": 334113.63257185614,
+                "scrubber_cost": 69438.58715505627,
+                "all_in_cost": 403552.21972691244
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.725312953843394,
+            "tce_per_day": 23215.938939475964,
+            "total_bc_kg": 179.92873304764052,
+            "chosen_utility": 23215.938939475964,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 587.1706871047292,
+                "requires_scrubber": false,
+                "speed": 12.725312953843394,
+                "tce_per_day": 23215.938939475964,
+                "total_bc_kg": 179.92873304764052,
+                "fuel_cost": 344879.97189668944,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 344879.97189668944
+              },
+              {
+                "fuel": "MGO",
+                "price": 729.028460511745,
+                "requires_scrubber": false,
+                "speed": 11.471230362450658,
+                "tce_per_day": 20881.00111310722,
+                "total_bc_kg": 150.4186045067114,
+                "fuel_cost": 355627.9549613059,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 355627.9549613059
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.5103220897536,
+                "requires_scrubber": true,
+                "speed": 14.455838630865237,
+                "tce_per_day": 23806.045711325212,
+                "total_bc_kg": 92.84694903628005,
+                "fuel_cost": 334113.63257185614,
+                "scrubber_cost": 69438.58715505627,
+                "all_in_cost": 403552.21972691244
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.725312953843394,
+            "tce_per_day": 23215.938939475964,
+            "total_bc_kg": 179.92873304764052,
+            "chosen_utility": 23215.938939475964,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 587.1706871047292,
+                "requires_scrubber": false,
+                "speed": 12.725312953843394,
+                "tce_per_day": 23215.938939475964,
+                "total_bc_kg": 179.92873304764052,
+                "fuel_cost": 344879.97189668944,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 344879.97189668944
+              },
+              {
+                "fuel": "MGO",
+                "price": 729.028460511745,
+                "requires_scrubber": false,
+                "speed": 11.471230362450658,
+                "tce_per_day": 20881.00111310722,
+                "total_bc_kg": 150.4186045067114,
+                "fuel_cost": 355627.9549613059,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 355627.9549613059
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.5103220897536,
+                "requires_scrubber": true,
+                "speed": 14.455838630865237,
+                "tce_per_day": 23806.045711325212,
+                "total_bc_kg": 92.84694903628005,
+                "fuel_cost": 334113.63257185614,
+                "scrubber_cost": 69438.58715505627,
+                "all_in_cost": 403552.21972691244
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 11.471230362450658,
+            "tce_per_day": 20881.00111310722,
+            "total_bc_kg": 150.4186045067114,
+            "chosen_utility": -1681.7895628994884,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 587.1706871047292,
+                "requires_scrubber": false,
+                "speed": 12.725312953843394,
+                "tce_per_day": 23215.938939475964,
+                "total_bc_kg": 179.92873304764052,
+                "fuel_cost": 344879.97189668944,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 344879.97189668944
+              },
+              {
+                "fuel": "MGO",
+                "price": 729.028460511745,
+                "requires_scrubber": false,
+                "speed": 11.471230362450658,
+                "tce_per_day": 20881.00111310722,
+                "total_bc_kg": 150.4186045067114,
+                "fuel_cost": 355627.9549613059,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 355627.9549613059
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.5103220897536,
+                "requires_scrubber": true,
+                "speed": 14.455838630865237,
+                "tce_per_day": 23806.045711325212,
+                "total_bc_kg": 92.84694903628005,
+                "fuel_cost": 334113.63257185614,
+                "scrubber_cost": 69438.58715505627,
+                "all_in_cost": 403552.21972691244
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.455838630865237,
+            "tce_per_day": 23806.045711325212,
+            "total_bc_kg": 92.84694903628005,
+            "chosen_utility": 9879.003355883204,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 587.1706871047292,
+                "requires_scrubber": false,
+                "speed": 12.725312953843394,
+                "tce_per_day": 23215.938939475964,
+                "total_bc_kg": 179.92873304764052,
+                "fuel_cost": 344879.97189668944,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 344879.97189668944
+              },
+              {
+                "fuel": "MGO",
+                "price": 729.028460511745,
+                "requires_scrubber": false,
+                "speed": 11.471230362450658,
+                "tce_per_day": 20881.00111310722,
+                "total_bc_kg": 150.4186045067114,
+                "fuel_cost": 355627.9549613059,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 355627.9549613059
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.5103220897536,
+                "requires_scrubber": true,
+                "speed": 14.455838630865237,
+                "tce_per_day": 23806.045711325212,
+                "total_bc_kg": 92.84694903628005,
+                "fuel_cost": 334113.63257185614,
+                "scrubber_cost": 69438.58715505627,
+                "all_in_cost": 403552.21972691244
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 22984.994082941917,
+          "mean_bc_kg": 139.19399373491052
+        }
+      },
+      {
+        "seed": 2036,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 15.701595844049407,
+            "tce_per_day": 25629.777149057354,
+            "total_bc_kg": 93.68382489765517,
+            "chosen_utility": 25629.777149057354,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 552.9021832602914,
+                "requires_scrubber": false,
+                "speed": 13.78502712636541,
+                "tce_per_day": 24820.732460730993,
+                "total_bc_kg": 181.88018929073937,
+                "fuel_cost": 328938.92977470305,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 328938.92977470305
+              },
+              {
+                "fuel": "MGO",
+                "price": 712.4367792236206,
+                "requires_scrubber": false,
+                "speed": 12.212874023475548,
+                "tce_per_day": 21980.024181909015,
+                "total_bc_kg": 147.18956877681504,
+                "fuel_cost": 340575.29158663785,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 340575.29158663785
+              },
+              {
+                "fuel": "HSFO",
+                "price": 420.3918794383023,
+                "requires_scrubber": true,
+                "speed": 15.701595844049407,
+                "tce_per_day": 25629.777149057354,
+                "total_bc_kg": 93.68382489765517,
+                "fuel_cost": 318733.82141080475,
+                "scrubber_cost": 63421.36986721104,
+                "all_in_cost": 382155.1912780158
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 13.78502712636541,
+            "tce_per_day": 24820.732460730993,
+            "total_bc_kg": 181.88018929073937,
+            "chosen_utility": 24820.732460730993,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 552.9021832602914,
+                "requires_scrubber": false,
+                "speed": 13.78502712636541,
+                "tce_per_day": 24820.732460730993,
+                "total_bc_kg": 181.88018929073937,
+                "fuel_cost": 328938.92977470305,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 328938.92977470305
+              },
+              {
+                "fuel": "MGO",
+                "price": 712.4367792236206,
+                "requires_scrubber": false,
+                "speed": 12.212874023475548,
+                "tce_per_day": 21980.024181909015,
+                "total_bc_kg": 147.18956877681504,
+                "fuel_cost": 340575.29158663785,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 340575.29158663785
+              },
+              {
+                "fuel": "HSFO",
+                "price": 420.3918794383023,
+                "requires_scrubber": true,
+                "speed": 15.701595844049407,
+                "tce_per_day": 25629.777149057354,
+                "total_bc_kg": 93.68382489765517,
+                "fuel_cost": 318733.82141080475,
+                "scrubber_cost": 63421.36986721104,
+                "all_in_cost": 382155.1912780158
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 13.78502712636541,
+            "tce_per_day": 24820.732460730993,
+            "total_bc_kg": 181.88018929073937,
+            "chosen_utility": 24820.732460730993,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 552.9021832602914,
+                "requires_scrubber": false,
+                "speed": 13.78502712636541,
+                "tce_per_day": 24820.732460730993,
+                "total_bc_kg": 181.88018929073937,
+                "fuel_cost": 328938.92977470305,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 328938.92977470305
+              },
+              {
+                "fuel": "MGO",
+                "price": 712.4367792236206,
+                "requires_scrubber": false,
+                "speed": 12.212874023475548,
+                "tce_per_day": 21980.024181909015,
+                "total_bc_kg": 147.18956877681504,
+                "fuel_cost": 340575.29158663785,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 340575.29158663785
+              },
+              {
+                "fuel": "HSFO",
+                "price": 420.3918794383023,
+                "requires_scrubber": true,
+                "speed": 15.701595844049407,
+                "tce_per_day": 25629.777149057354,
+                "total_bc_kg": 93.68382489765517,
+                "fuel_cost": 318733.82141080475,
+                "scrubber_cost": 63421.36986721104,
+                "all_in_cost": 382155.1912780158
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 12.212874023475548,
+            "tce_per_day": 21980.024181909015,
+            "total_bc_kg": 147.18956877681504,
+            "chosen_utility": -98.4111346132413,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 552.9021832602914,
+                "requires_scrubber": false,
+                "speed": 13.78502712636541,
+                "tce_per_day": 24820.732460730993,
+                "total_bc_kg": 181.88018929073937,
+                "fuel_cost": 328938.92977470305,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 328938.92977470305
+              },
+              {
+                "fuel": "MGO",
+                "price": 712.4367792236206,
+                "requires_scrubber": false,
+                "speed": 12.212874023475548,
+                "tce_per_day": 21980.024181909015,
+                "total_bc_kg": 147.18956877681504,
+                "fuel_cost": 340575.29158663785,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 340575.29158663785
+              },
+              {
+                "fuel": "HSFO",
+                "price": 420.3918794383023,
+                "requires_scrubber": true,
+                "speed": 15.701595844049407,
+                "tce_per_day": 25629.777149057354,
+                "total_bc_kg": 93.68382489765517,
+                "fuel_cost": 318733.82141080475,
+                "scrubber_cost": 63421.36986721104,
+                "all_in_cost": 382155.1912780158
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 15.701595844049407,
+            "tce_per_day": 25629.777149057354,
+            "total_bc_kg": 93.68382489765517,
+            "chosen_utility": 11577.203414409078,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 552.9021832602914,
+                "requires_scrubber": false,
+                "speed": 13.78502712636541,
+                "tce_per_day": 24820.732460730993,
+                "total_bc_kg": 181.88018929073937,
+                "fuel_cost": 328938.92977470305,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 328938.92977470305
+              },
+              {
+                "fuel": "MGO",
+                "price": 712.4367792236206,
+                "requires_scrubber": false,
+                "speed": 12.212874023475548,
+                "tce_per_day": 21980.024181909015,
+                "total_bc_kg": 147.18956877681504,
+                "fuel_cost": 340575.29158663785,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 340575.29158663785
+              },
+              {
+                "fuel": "HSFO",
+                "price": 420.3918794383023,
+                "requires_scrubber": true,
+                "speed": 15.701595844049407,
+                "tce_per_day": 25629.777149057354,
+                "total_bc_kg": 93.68382489765517,
+                "fuel_cost": 318733.82141080475,
+                "scrubber_cost": 63421.36986721104,
+                "all_in_cost": 382155.1912780158
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 24576.20868029714,
+          "mean_bc_kg": 139.6635194307208
+        }
+      },
+      {
+        "seed": 2041,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.902101612007757,
+            "tce_per_day": 26416.496404250825,
+            "total_bc_kg": 185.65777282894325,
+            "chosen_utility": 26416.496404250825,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 573.1393019606865,
+                "requires_scrubber": false,
+                "speed": 12.902101612007757,
+                "tce_per_day": 26416.496404250825,
+                "total_bc_kg": 185.65777282894325,
+                "fuel_cost": 348213.743724413,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 348213.743724413
+              },
+              {
+                "fuel": "MGO",
+                "price": 620.4351440984158,
+                "requires_scrubber": false,
+                "speed": 12.423434234422025,
+                "tce_per_day": 25450.41811667782,
+                "total_bc_kg": 173.57403728133988,
+                "fuel_cost": 351726.0204054211,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 351726.0204054211
+              },
+              {
+                "fuel": "HSFO",
+                "price": 513.0098508086712,
+                "requires_scrubber": true,
+                "speed": 13.600853256873137,
+                "tce_per_day": 25304.13516177041,
+                "total_bc_kg": 84.36216643653187,
+                "fuel_cost": 343653.3599365792,
+                "scrubber_cost": 67534.52675067849,
+                "all_in_cost": 411187.8866872577
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.902101612007757,
+            "tce_per_day": 26416.496404250825,
+            "total_bc_kg": 185.65777282894325,
+            "chosen_utility": 26416.496404250825,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 573.1393019606865,
+                "requires_scrubber": false,
+                "speed": 12.902101612007757,
+                "tce_per_day": 26416.496404250825,
+                "total_bc_kg": 185.65777282894325,
+                "fuel_cost": 348213.743724413,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 348213.743724413
+              },
+              {
+                "fuel": "MGO",
+                "price": 620.4351440984158,
+                "requires_scrubber": false,
+                "speed": 12.423434234422025,
+                "tce_per_day": 25450.41811667782,
+                "total_bc_kg": 173.57403728133988,
+                "fuel_cost": 351726.0204054211,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 351726.0204054211
+              },
+              {
+                "fuel": "HSFO",
+                "price": 513.0098508086712,
+                "requires_scrubber": true,
+                "speed": 13.600853256873137,
+                "tce_per_day": 25304.13516177041,
+                "total_bc_kg": 84.36216643653187,
+                "fuel_cost": 343653.3599365792,
+                "scrubber_cost": 67534.52675067849,
+                "all_in_cost": 411187.8866872577
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.902101612007757,
+            "tce_per_day": 26416.496404250825,
+            "total_bc_kg": 185.65777282894325,
+            "chosen_utility": 26416.496404250825,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 573.1393019606865,
+                "requires_scrubber": false,
+                "speed": 12.902101612007757,
+                "tce_per_day": 26416.496404250825,
+                "total_bc_kg": 185.65777282894325,
+                "fuel_cost": 348213.743724413,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 348213.743724413
+              },
+              {
+                "fuel": "MGO",
+                "price": 620.4351440984158,
+                "requires_scrubber": false,
+                "speed": 12.423434234422025,
+                "tce_per_day": 25450.41811667782,
+                "total_bc_kg": 173.57403728133988,
+                "fuel_cost": 351726.0204054211,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 351726.0204054211
+              },
+              {
+                "fuel": "HSFO",
+                "price": 513.0098508086712,
+                "requires_scrubber": true,
+                "speed": 13.600853256873137,
+                "tce_per_day": 25304.13516177041,
+                "total_bc_kg": 84.36216643653187,
+                "fuel_cost": 343653.3599365792,
+                "scrubber_cost": 67534.52675067849,
+                "all_in_cost": 411187.8866872577
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 12.423434234422025,
+            "tce_per_day": 25450.41811667782,
+            "total_bc_kg": 173.57403728133988,
+            "chosen_utility": -585.687475523162,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 573.1393019606865,
+                "requires_scrubber": false,
+                "speed": 12.902101612007757,
+                "tce_per_day": 26416.496404250825,
+                "total_bc_kg": 185.65777282894325,
+                "fuel_cost": 348213.743724413,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 348213.743724413
+              },
+              {
+                "fuel": "MGO",
+                "price": 620.4351440984158,
+                "requires_scrubber": false,
+                "speed": 12.423434234422025,
+                "tce_per_day": 25450.41811667782,
+                "total_bc_kg": 173.57403728133988,
+                "fuel_cost": 351726.0204054211,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 351726.0204054211
+              },
+              {
+                "fuel": "HSFO",
+                "price": 513.0098508086712,
+                "requires_scrubber": true,
+                "speed": 13.600853256873137,
+                "tce_per_day": 25304.13516177041,
+                "total_bc_kg": 84.36216643653187,
+                "fuel_cost": 343653.3599365792,
+                "scrubber_cost": 67534.52675067849,
+                "all_in_cost": 411187.8866872577
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 13.600853256873137,
+            "tce_per_day": 25304.13516177041,
+            "total_bc_kg": 84.36216643653187,
+            "chosen_utility": 12649.81019629063,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 573.1393019606865,
+                "requires_scrubber": false,
+                "speed": 12.902101612007757,
+                "tce_per_day": 26416.496404250825,
+                "total_bc_kg": 185.65777282894325,
+                "fuel_cost": 348213.743724413,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 348213.743724413
+              },
+              {
+                "fuel": "MGO",
+                "price": 620.4351440984158,
+                "requires_scrubber": false,
+                "speed": 12.423434234422025,
+                "tce_per_day": 25450.41811667782,
+                "total_bc_kg": 173.57403728133988,
+                "fuel_cost": 351726.0204054211,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 351726.0204054211
+              },
+              {
+                "fuel": "HSFO",
+                "price": 513.0098508086712,
+                "requires_scrubber": true,
+                "speed": 13.600853256873137,
+                "tce_per_day": 25304.13516177041,
+                "total_bc_kg": 84.36216643653187,
+                "fuel_cost": 343653.3599365792,
+                "scrubber_cost": 67534.52675067849,
+                "all_in_cost": 411187.8866872577
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "VLSFO": 0.6,
+            "MGO": 0.2,
+            "HSFO": 0.2
+          },
+          "mean_tce_per_day": 26000.80849824014,
+          "mean_bc_kg": 162.9819044409403
+        }
+      },
+      {
+        "seed": 2046,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.660871739396617,
+            "tce_per_day": 24357.36964672167,
+            "total_bc_kg": 97.65799151231623,
+            "chosen_utility": 24357.36964672167,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 554.7796052478261,
+                "requires_scrubber": false,
+                "speed": 12.720387014569116,
+                "tce_per_day": 23399.17900502385,
+                "total_bc_kg": 185.5150975953231,
+                "fuel_cost": 336347.568951394,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 336347.568951394
+              },
+              {
+                "fuel": "MGO",
+                "price": 735.3274349256358,
+                "requires_scrubber": false,
+                "speed": 11.11377871725128,
+                "tce_per_day": 20390.61399531715,
+                "total_bc_kg": 146.87544836811736,
+                "fuel_cost": 349982.0884322239,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349982.0884322239
+              },
+              {
+                "fuel": "HSFO",
+                "price": 411.85121266999533,
+                "requires_scrubber": true,
+                "speed": 14.660871739396617,
+                "tce_per_day": 24357.36964672167,
+                "total_bc_kg": 97.65799151231623,
+                "fuel_cost": 325053.2473565607,
+                "scrubber_cost": 66999.99380834255,
+                "all_in_cost": 392053.2411649033
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.720387014569116,
+            "tce_per_day": 23399.17900502385,
+            "total_bc_kg": 185.5150975953231,
+            "chosen_utility": 23399.17900502385,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 554.7796052478261,
+                "requires_scrubber": false,
+                "speed": 12.720387014569116,
+                "tce_per_day": 23399.17900502385,
+                "total_bc_kg": 185.5150975953231,
+                "fuel_cost": 336347.568951394,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 336347.568951394
+              },
+              {
+                "fuel": "MGO",
+                "price": 735.3274349256358,
+                "requires_scrubber": false,
+                "speed": 11.11377871725128,
+                "tce_per_day": 20390.61399531715,
+                "total_bc_kg": 146.87544836811736,
+                "fuel_cost": 349982.0884322239,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349982.0884322239
+              },
+              {
+                "fuel": "HSFO",
+                "price": 411.85121266999533,
+                "requires_scrubber": true,
+                "speed": 14.660871739396617,
+                "tce_per_day": 24357.36964672167,
+                "total_bc_kg": 97.65799151231623,
+                "fuel_cost": 325053.2473565607,
+                "scrubber_cost": 66999.99380834255,
+                "all_in_cost": 392053.2411649033
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.720387014569116,
+            "tce_per_day": 23399.17900502385,
+            "total_bc_kg": 185.5150975953231,
+            "chosen_utility": 23399.17900502385,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 554.7796052478261,
+                "requires_scrubber": false,
+                "speed": 12.720387014569116,
+                "tce_per_day": 23399.17900502385,
+                "total_bc_kg": 185.5150975953231,
+                "fuel_cost": 336347.568951394,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 336347.568951394
+              },
+              {
+                "fuel": "MGO",
+                "price": 735.3274349256358,
+                "requires_scrubber": false,
+                "speed": 11.11377871725128,
+                "tce_per_day": 20390.61399531715,
+                "total_bc_kg": 146.87544836811736,
+                "fuel_cost": 349982.0884322239,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349982.0884322239
+              },
+              {
+                "fuel": "HSFO",
+                "price": 411.85121266999533,
+                "requires_scrubber": true,
+                "speed": 14.660871739396617,
+                "tce_per_day": 24357.36964672167,
+                "total_bc_kg": 97.65799151231623,
+                "fuel_cost": 325053.2473565607,
+                "scrubber_cost": 66999.99380834255,
+                "all_in_cost": 392053.2411649033
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 11.11377871725128,
+            "tce_per_day": 20390.61399531715,
+            "total_bc_kg": 146.87544836811736,
+            "chosen_utility": -1640.7032599004524,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 554.7796052478261,
+                "requires_scrubber": false,
+                "speed": 12.720387014569116,
+                "tce_per_day": 23399.17900502385,
+                "total_bc_kg": 185.5150975953231,
+                "fuel_cost": 336347.568951394,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 336347.568951394
+              },
+              {
+                "fuel": "MGO",
+                "price": 735.3274349256358,
+                "requires_scrubber": false,
+                "speed": 11.11377871725128,
+                "tce_per_day": 20390.61399531715,
+                "total_bc_kg": 146.87544836811736,
+                "fuel_cost": 349982.0884322239,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349982.0884322239
+              },
+              {
+                "fuel": "HSFO",
+                "price": 411.85121266999533,
+                "requires_scrubber": true,
+                "speed": 14.660871739396617,
+                "tce_per_day": 24357.36964672167,
+                "total_bc_kg": 97.65799151231623,
+                "fuel_cost": 325053.2473565607,
+                "scrubber_cost": 66999.99380834255,
+                "all_in_cost": 392053.2411649033
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.660871739396617,
+            "tce_per_day": 24357.36964672167,
+            "total_bc_kg": 97.65799151231623,
+            "chosen_utility": 9708.670919874234,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 554.7796052478261,
+                "requires_scrubber": false,
+                "speed": 12.720387014569116,
+                "tce_per_day": 23399.17900502385,
+                "total_bc_kg": 185.5150975953231,
+                "fuel_cost": 336347.568951394,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 336347.568951394
+              },
+              {
+                "fuel": "MGO",
+                "price": 735.3274349256358,
+                "requires_scrubber": false,
+                "speed": 11.11377871725128,
+                "tce_per_day": 20390.61399531715,
+                "total_bc_kg": 146.87544836811736,
+                "fuel_cost": 349982.0884322239,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349982.0884322239
+              },
+              {
+                "fuel": "HSFO",
+                "price": 411.85121266999533,
+                "requires_scrubber": true,
+                "speed": 14.660871739396617,
+                "tce_per_day": 24357.36964672167,
+                "total_bc_kg": 97.65799151231623,
+                "fuel_cost": 325053.2473565607,
+                "scrubber_cost": 66999.99380834255,
+                "all_in_cost": 392053.2411649033
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 23180.742259761635,
+          "mean_bc_kg": 142.6443253166792
+        }
+      },
+      {
+        "seed": 2051,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 15.441345852018769,
+            "tce_per_day": 27104.74848725237,
+            "total_bc_kg": 90.56785738627474,
+            "chosen_utility": 27104.74848725237,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 652.4116357486364,
+                "requires_scrubber": false,
+                "speed": 12.790446210318112,
+                "tce_per_day": 24678.87538556453,
+                "total_bc_kg": 158.63625556040108,
+                "fuel_cost": 337486.54093522724,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337486.54093522724
+              },
+              {
+                "fuel": "MGO",
+                "price": 653.2886449586114,
+                "requires_scrubber": false,
+                "speed": 12.782256200268542,
+                "tce_per_day": 24663.104581856594,
+                "total_bc_kg": 158.45843545538048,
+                "fuel_cost": 337548.84095172357,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337548.84095172357
+              },
+              {
+                "fuel": "HSFO",
+                "price": 438.7857184317891,
+                "requires_scrubber": true,
+                "speed": 15.441345852018769,
+                "tce_per_day": 27104.74848725237,
+                "total_bc_kg": 90.56785738627474,
+                "fuel_cost": 321655.99667670205,
+                "scrubber_cost": 61235.56337798157,
+                "all_in_cost": 382891.5600546836
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 15.441345852018769,
+            "tce_per_day": 27104.74848725237,
+            "total_bc_kg": 90.56785738627474,
+            "chosen_utility": 25604.74848725237,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 652.4116357486364,
+                "requires_scrubber": false,
+                "speed": 12.790446210318112,
+                "tce_per_day": 24678.87538556453,
+                "total_bc_kg": 158.63625556040108,
+                "fuel_cost": 337486.54093522724,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337486.54093522724
+              },
+              {
+                "fuel": "MGO",
+                "price": 653.2886449586114,
+                "requires_scrubber": false,
+                "speed": 12.782256200268542,
+                "tce_per_day": 24663.104581856594,
+                "total_bc_kg": 158.45843545538048,
+                "fuel_cost": 337548.84095172357,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337548.84095172357
+              },
+              {
+                "fuel": "HSFO",
+                "price": 438.7857184317891,
+                "requires_scrubber": true,
+                "speed": 15.441345852018769,
+                "tce_per_day": 27104.74848725237,
+                "total_bc_kg": 90.56785738627474,
+                "fuel_cost": 321655.99667670205,
+                "scrubber_cost": 61235.56337798157,
+                "all_in_cost": 382891.5600546836
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.790446210318112,
+            "tce_per_day": 24678.87538556453,
+            "total_bc_kg": 158.63625556040108,
+            "chosen_utility": 24678.87538556453,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 652.4116357486364,
+                "requires_scrubber": false,
+                "speed": 12.790446210318112,
+                "tce_per_day": 24678.87538556453,
+                "total_bc_kg": 158.63625556040108,
+                "fuel_cost": 337486.54093522724,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337486.54093522724
+              },
+              {
+                "fuel": "MGO",
+                "price": 653.2886449586114,
+                "requires_scrubber": false,
+                "speed": 12.782256200268542,
+                "tce_per_day": 24663.104581856594,
+                "total_bc_kg": 158.45843545538048,
+                "fuel_cost": 337548.84095172357,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337548.84095172357
+              },
+              {
+                "fuel": "HSFO",
+                "price": 438.7857184317891,
+                "requires_scrubber": true,
+                "speed": 15.441345852018769,
+                "tce_per_day": 27104.74848725237,
+                "total_bc_kg": 90.56785738627474,
+                "fuel_cost": 321655.99667670205,
+                "scrubber_cost": 61235.56337798157,
+                "all_in_cost": 382891.5600546836
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 12.782256200268542,
+            "tce_per_day": 24663.104581856594,
+            "total_bc_kg": 158.45843545538048,
+            "chosen_utility": 894.339263549522,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 652.4116357486364,
+                "requires_scrubber": false,
+                "speed": 12.790446210318112,
+                "tce_per_day": 24678.87538556453,
+                "total_bc_kg": 158.63625556040108,
+                "fuel_cost": 337486.54093522724,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337486.54093522724
+              },
+              {
+                "fuel": "MGO",
+                "price": 653.2886449586114,
+                "requires_scrubber": false,
+                "speed": 12.782256200268542,
+                "tce_per_day": 24663.104581856594,
+                "total_bc_kg": 158.45843545538048,
+                "fuel_cost": 337548.84095172357,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337548.84095172357
+              },
+              {
+                "fuel": "HSFO",
+                "price": 438.7857184317891,
+                "requires_scrubber": true,
+                "speed": 15.441345852018769,
+                "tce_per_day": 27104.74848725237,
+                "total_bc_kg": 90.56785738627474,
+                "fuel_cost": 321655.99667670205,
+                "scrubber_cost": 61235.56337798157,
+                "all_in_cost": 382891.5600546836
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 15.441345852018769,
+            "tce_per_day": 27104.74848725237,
+            "total_bc_kg": 90.56785738627474,
+            "chosen_utility": 13519.56987931116,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 652.4116357486364,
+                "requires_scrubber": false,
+                "speed": 12.790446210318112,
+                "tce_per_day": 24678.87538556453,
+                "total_bc_kg": 158.63625556040108,
+                "fuel_cost": 337486.54093522724,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337486.54093522724
+              },
+              {
+                "fuel": "MGO",
+                "price": 653.2886449586114,
+                "requires_scrubber": false,
+                "speed": 12.782256200268542,
+                "tce_per_day": 24663.104581856594,
+                "total_bc_kg": 158.45843545538048,
+                "fuel_cost": 337548.84095172357,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 337548.84095172357
+              },
+              {
+                "fuel": "HSFO",
+                "price": 438.7857184317891,
+                "requires_scrubber": true,
+                "speed": 15.441345852018769,
+                "tce_per_day": 27104.74848725237,
+                "total_bc_kg": 90.56785738627474,
+                "fuel_cost": 321655.99667670205,
+                "scrubber_cost": 61235.56337798157,
+                "all_in_cost": 382891.5600546836
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.6,
+            "VLSFO": 0.2,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 26131.24508583565,
+          "mean_bc_kg": 117.75965263492117
+        }
+      },
+      {
+        "seed": 2056,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.085835116786313,
+            "tce_per_day": 21095.75581315948,
+            "total_bc_kg": 167.29582500443763,
+            "chosen_utility": 21095.75581315948,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 597.2990412837617,
+                "requires_scrubber": false,
+                "speed": 12.085835116786313,
+                "tce_per_day": 21095.75581315948,
+                "total_bc_kg": 167.29582500443763,
+                "fuel_cost": 325497.8613901845,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 325497.8613901845
+              },
+              {
+                "fuel": "MGO",
+                "price": 684.8944093328633,
+                "requires_scrubber": false,
+                "speed": 11.318090820162322,
+                "tce_per_day": 19719.386204360213,
+                "total_bc_kg": 149.49520650699577,
+                "fuel_cost": 332078.6012122666,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 332078.6012122666
+              },
+              {
+                "fuel": "HSFO",
+                "price": 481.34371751122524,
+                "requires_scrubber": true,
+                "speed": 13.399423000519997,
+                "tce_per_day": 20877.460886979112,
+                "total_bc_kg": 83.71391237892348,
+                "fuel_cost": 316650.32670871663,
+                "scrubber_cost": 72591.82203760854,
+                "all_in_cost": 389242.14874632517
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.085835116786313,
+            "tce_per_day": 21095.75581315948,
+            "total_bc_kg": 167.29582500443763,
+            "chosen_utility": 21095.75581315948,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 597.2990412837617,
+                "requires_scrubber": false,
+                "speed": 12.085835116786313,
+                "tce_per_day": 21095.75581315948,
+                "total_bc_kg": 167.29582500443763,
+                "fuel_cost": 325497.8613901845,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 325497.8613901845
+              },
+              {
+                "fuel": "MGO",
+                "price": 684.8944093328633,
+                "requires_scrubber": false,
+                "speed": 11.318090820162322,
+                "tce_per_day": 19719.386204360213,
+                "total_bc_kg": 149.49520650699577,
+                "fuel_cost": 332078.6012122666,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 332078.6012122666
+              },
+              {
+                "fuel": "HSFO",
+                "price": 481.34371751122524,
+                "requires_scrubber": true,
+                "speed": 13.399423000519997,
+                "tce_per_day": 20877.460886979112,
+                "total_bc_kg": 83.71391237892348,
+                "fuel_cost": 316650.32670871663,
+                "scrubber_cost": 72591.82203760854,
+                "all_in_cost": 389242.14874632517
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.085835116786313,
+            "tce_per_day": 21095.75581315948,
+            "total_bc_kg": 167.29582500443763,
+            "chosen_utility": 21095.75581315948,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 597.2990412837617,
+                "requires_scrubber": false,
+                "speed": 12.085835116786313,
+                "tce_per_day": 21095.75581315948,
+                "total_bc_kg": 167.29582500443763,
+                "fuel_cost": 325497.8613901845,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 325497.8613901845
+              },
+              {
+                "fuel": "MGO",
+                "price": 684.8944093328633,
+                "requires_scrubber": false,
+                "speed": 11.318090820162322,
+                "tce_per_day": 19719.386204360213,
+                "total_bc_kg": 149.49520650699577,
+                "fuel_cost": 332078.6012122666,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 332078.6012122666
+              },
+              {
+                "fuel": "HSFO",
+                "price": 481.34371751122524,
+                "requires_scrubber": true,
+                "speed": 13.399423000519997,
+                "tce_per_day": 20877.460886979112,
+                "total_bc_kg": 83.71391237892348,
+                "fuel_cost": 316650.32670871663,
+                "scrubber_cost": 72591.82203760854,
+                "all_in_cost": 389242.14874632517
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 11.318090820162322,
+            "tce_per_day": 19719.386204360213,
+            "total_bc_kg": 149.49520650699577,
+            "chosen_utility": -2704.8947716891525,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 597.2990412837617,
+                "requires_scrubber": false,
+                "speed": 12.085835116786313,
+                "tce_per_day": 21095.75581315948,
+                "total_bc_kg": 167.29582500443763,
+                "fuel_cost": 325497.8613901845,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 325497.8613901845
+              },
+              {
+                "fuel": "MGO",
+                "price": 684.8944093328633,
+                "requires_scrubber": false,
+                "speed": 11.318090820162322,
+                "tce_per_day": 19719.386204360213,
+                "total_bc_kg": 149.49520650699577,
+                "fuel_cost": 332078.6012122666,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 332078.6012122666
+              },
+              {
+                "fuel": "HSFO",
+                "price": 481.34371751122524,
+                "requires_scrubber": true,
+                "speed": 13.399423000519997,
+                "tce_per_day": 20877.460886979112,
+                "total_bc_kg": 83.71391237892348,
+                "fuel_cost": 316650.32670871663,
+                "scrubber_cost": 72591.82203760854,
+                "all_in_cost": 389242.14874632517
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 13.399423000519997,
+            "tce_per_day": 20877.460886979112,
+            "total_bc_kg": 83.71391237892348,
+            "chosen_utility": 8320.374030140589,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 597.2990412837617,
+                "requires_scrubber": false,
+                "speed": 12.085835116786313,
+                "tce_per_day": 21095.75581315948,
+                "total_bc_kg": 167.29582500443763,
+                "fuel_cost": 325497.8613901845,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 325497.8613901845
+              },
+              {
+                "fuel": "MGO",
+                "price": 684.8944093328633,
+                "requires_scrubber": false,
+                "speed": 11.318090820162322,
+                "tce_per_day": 19719.386204360213,
+                "total_bc_kg": 149.49520650699577,
+                "fuel_cost": 332078.6012122666,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 332078.6012122666
+              },
+              {
+                "fuel": "HSFO",
+                "price": 481.34371751122524,
+                "requires_scrubber": true,
+                "speed": 13.399423000519997,
+                "tce_per_day": 20877.460886979112,
+                "total_bc_kg": 83.71391237892348,
+                "fuel_cost": 316650.32670871663,
+                "scrubber_cost": 72591.82203760854,
+                "all_in_cost": 389242.14874632517
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "VLSFO": 0.6,
+            "MGO": 0.2,
+            "HSFO": 0.2
+          },
+          "mean_tce_per_day": 20776.822906163554,
+          "mean_bc_kg": 147.01931877984643
+        }
+      },
+      {
+        "seed": 2061,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.782846040313826,
+            "tce_per_day": 26287.52019588125,
+            "total_bc_kg": 96.63700617937972,
+            "chosen_utility": 26287.52019588125,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 590.3768720534175,
+                "requires_scrubber": false,
+                "speed": 12.984713061273938,
+                "tce_per_day": 25382.18254097108,
+                "total_bc_kg": 187.4480793971564,
+                "fuel_cost": 361775.7714020391,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 361775.7714020391
+              },
+              {
+                "fuel": "MGO",
+                "price": 668.3286644934319,
+                "requires_scrubber": false,
+                "speed": 12.236712718036841,
+                "tce_per_day": 23917.673192353155,
+                "total_bc_kg": 168.85602841646957,
+                "fuel_cost": 367698.5425757582,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 367698.5425757582
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.7155148934238,
+                "requires_scrubber": true,
+                "speed": 14.782846040313826,
+                "tce_per_day": 26287.52019588125,
+                "total_bc_kg": 96.63700617937972,
+                "fuel_cost": 350666.9582879136,
+                "scrubber_cost": 67308.20325465982,
+                "all_in_cost": 417975.1615425734
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.984713061273938,
+            "tce_per_day": 25382.18254097108,
+            "total_bc_kg": 187.4480793971564,
+            "chosen_utility": 25382.18254097108,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 590.3768720534175,
+                "requires_scrubber": false,
+                "speed": 12.984713061273938,
+                "tce_per_day": 25382.18254097108,
+                "total_bc_kg": 187.4480793971564,
+                "fuel_cost": 361775.7714020391,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 361775.7714020391
+              },
+              {
+                "fuel": "MGO",
+                "price": 668.3286644934319,
+                "requires_scrubber": false,
+                "speed": 12.236712718036841,
+                "tce_per_day": 23917.673192353155,
+                "total_bc_kg": 168.85602841646957,
+                "fuel_cost": 367698.5425757582,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 367698.5425757582
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.7155148934238,
+                "requires_scrubber": true,
+                "speed": 14.782846040313826,
+                "tce_per_day": 26287.52019588125,
+                "total_bc_kg": 96.63700617937972,
+                "fuel_cost": 350666.9582879136,
+                "scrubber_cost": 67308.20325465982,
+                "all_in_cost": 417975.1615425734
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.984713061273938,
+            "tce_per_day": 25382.18254097108,
+            "total_bc_kg": 187.4480793971564,
+            "chosen_utility": 25382.18254097108,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 590.3768720534175,
+                "requires_scrubber": false,
+                "speed": 12.984713061273938,
+                "tce_per_day": 25382.18254097108,
+                "total_bc_kg": 187.4480793971564,
+                "fuel_cost": 361775.7714020391,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 361775.7714020391
+              },
+              {
+                "fuel": "MGO",
+                "price": 668.3286644934319,
+                "requires_scrubber": false,
+                "speed": 12.236712718036841,
+                "tce_per_day": 23917.673192353155,
+                "total_bc_kg": 168.85602841646957,
+                "fuel_cost": 367698.5425757582,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 367698.5425757582
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.7155148934238,
+                "requires_scrubber": true,
+                "speed": 14.782846040313826,
+                "tce_per_day": 26287.52019588125,
+                "total_bc_kg": 96.63700617937972,
+                "fuel_cost": 350666.9582879136,
+                "scrubber_cost": 67308.20325465982,
+                "all_in_cost": 417975.1615425734
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 12.236712718036841,
+            "tce_per_day": 23917.673192353155,
+            "total_bc_kg": 168.85602841646957,
+            "chosen_utility": -1410.7310701172792,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 590.3768720534175,
+                "requires_scrubber": false,
+                "speed": 12.984713061273938,
+                "tce_per_day": 25382.18254097108,
+                "total_bc_kg": 187.4480793971564,
+                "fuel_cost": 361775.7714020391,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 361775.7714020391
+              },
+              {
+                "fuel": "MGO",
+                "price": 668.3286644934319,
+                "requires_scrubber": false,
+                "speed": 12.236712718036841,
+                "tce_per_day": 23917.673192353155,
+                "total_bc_kg": 168.85602841646957,
+                "fuel_cost": 367698.5425757582,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 367698.5425757582
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.7155148934238,
+                "requires_scrubber": true,
+                "speed": 14.782846040313826,
+                "tce_per_day": 26287.52019588125,
+                "total_bc_kg": 96.63700617937972,
+                "fuel_cost": 350666.9582879136,
+                "scrubber_cost": 67308.20325465982,
+                "all_in_cost": 417975.1615425734
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.782846040313826,
+            "tce_per_day": 26287.52019588125,
+            "total_bc_kg": 96.63700617937972,
+            "chosen_utility": 11791.969268974291,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 590.3768720534175,
+                "requires_scrubber": false,
+                "speed": 12.984713061273938,
+                "tce_per_day": 25382.18254097108,
+                "total_bc_kg": 187.4480793971564,
+                "fuel_cost": 361775.7714020391,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 361775.7714020391
+              },
+              {
+                "fuel": "MGO",
+                "price": 668.3286644934319,
+                "requires_scrubber": false,
+                "speed": 12.236712718036841,
+                "tce_per_day": 23917.673192353155,
+                "total_bc_kg": 168.85602841646957,
+                "fuel_cost": 367698.5425757582,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 367698.5425757582
+              },
+              {
+                "fuel": "HSFO",
+                "price": 449.7155148934238,
+                "requires_scrubber": true,
+                "speed": 14.782846040313826,
+                "tce_per_day": 26287.52019588125,
+                "total_bc_kg": 96.63700617937972,
+                "fuel_cost": 350666.9582879136,
+                "scrubber_cost": 67308.20325465982,
+                "all_in_cost": 417975.1615425734
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 25451.415733211565,
+          "mean_bc_kg": 147.40523991390836
+        }
+      },
+      {
+        "seed": 2066,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.05516205855023,
+            "tce_per_day": 23248.62947812616,
+            "total_bc_kg": 87.17620380189447,
+            "chosen_utility": 23248.62947812616,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 634.0091303396772,
+                "requires_scrubber": false,
+                "speed": 12.335357557221524,
+                "tce_per_day": 22630.282575058496,
+                "total_bc_kg": 167.12815974343215,
+                "fuel_cost": 345221.6445548111,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 345221.6445548111
+              },
+              {
+                "fuel": "MGO",
+                "price": 693.9171855535175,
+                "requires_scrubber": false,
+                "speed": 11.813017183039955,
+                "tce_per_day": 21652.146288789572,
+                "total_bc_kg": 155.10901212255737,
+                "fuel_cost": 349703.80169495684,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349703.80169495684
+              },
+              {
+                "fuel": "HSFO",
+                "price": 482.39445836798154,
+                "requires_scrubber": true,
+                "speed": 14.05516205855023,
+                "tce_per_day": 23248.62947812616,
+                "total_bc_kg": 87.17620380189447,
+                "fuel_cost": 333635.0670328755,
+                "scrubber_cost": 70272.25138742768,
+                "all_in_cost": 403907.31842030317
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.335357557221524,
+            "tce_per_day": 22630.282575058496,
+            "total_bc_kg": 167.12815974343215,
+            "chosen_utility": 22630.282575058496,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 634.0091303396772,
+                "requires_scrubber": false,
+                "speed": 12.335357557221524,
+                "tce_per_day": 22630.282575058496,
+                "total_bc_kg": 167.12815974343215,
+                "fuel_cost": 345221.6445548111,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 345221.6445548111
+              },
+              {
+                "fuel": "MGO",
+                "price": 693.9171855535175,
+                "requires_scrubber": false,
+                "speed": 11.813017183039955,
+                "tce_per_day": 21652.146288789572,
+                "total_bc_kg": 155.10901212255737,
+                "fuel_cost": 349703.80169495684,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349703.80169495684
+              },
+              {
+                "fuel": "HSFO",
+                "price": 482.39445836798154,
+                "requires_scrubber": true,
+                "speed": 14.05516205855023,
+                "tce_per_day": 23248.62947812616,
+                "total_bc_kg": 87.17620380189447,
+                "fuel_cost": 333635.0670328755,
+                "scrubber_cost": 70272.25138742768,
+                "all_in_cost": 403907.31842030317
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.335357557221524,
+            "tce_per_day": 22630.282575058496,
+            "total_bc_kg": 167.12815974343215,
+            "chosen_utility": 22630.282575058496,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 634.0091303396772,
+                "requires_scrubber": false,
+                "speed": 12.335357557221524,
+                "tce_per_day": 22630.282575058496,
+                "total_bc_kg": 167.12815974343215,
+                "fuel_cost": 345221.6445548111,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 345221.6445548111
+              },
+              {
+                "fuel": "MGO",
+                "price": 693.9171855535175,
+                "requires_scrubber": false,
+                "speed": 11.813017183039955,
+                "tce_per_day": 21652.146288789572,
+                "total_bc_kg": 155.10901212255737,
+                "fuel_cost": 349703.80169495684,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349703.80169495684
+              },
+              {
+                "fuel": "HSFO",
+                "price": 482.39445836798154,
+                "requires_scrubber": true,
+                "speed": 14.05516205855023,
+                "tce_per_day": 23248.62947812616,
+                "total_bc_kg": 87.17620380189447,
+                "fuel_cost": 333635.0670328755,
+                "scrubber_cost": 70272.25138742768,
+                "all_in_cost": 403907.31842030317
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 11.813017183039955,
+            "tce_per_day": 21652.146288789572,
+            "total_bc_kg": 155.10901212255737,
+            "chosen_utility": -1614.2055295940336,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 634.0091303396772,
+                "requires_scrubber": false,
+                "speed": 12.335357557221524,
+                "tce_per_day": 22630.282575058496,
+                "total_bc_kg": 167.12815974343215,
+                "fuel_cost": 345221.6445548111,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 345221.6445548111
+              },
+              {
+                "fuel": "MGO",
+                "price": 693.9171855535175,
+                "requires_scrubber": false,
+                "speed": 11.813017183039955,
+                "tce_per_day": 21652.146288789572,
+                "total_bc_kg": 155.10901212255737,
+                "fuel_cost": 349703.80169495684,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349703.80169495684
+              },
+              {
+                "fuel": "HSFO",
+                "price": 482.39445836798154,
+                "requires_scrubber": true,
+                "speed": 14.05516205855023,
+                "tce_per_day": 23248.62947812616,
+                "total_bc_kg": 87.17620380189447,
+                "fuel_cost": 333635.0670328755,
+                "scrubber_cost": 70272.25138742768,
+                "all_in_cost": 403907.31842030317
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 14.05516205855023,
+            "tce_per_day": 23248.62947812616,
+            "total_bc_kg": 87.17620380189447,
+            "chosen_utility": 10172.19890784199,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 634.0091303396772,
+                "requires_scrubber": false,
+                "speed": 12.335357557221524,
+                "tce_per_day": 22630.282575058496,
+                "total_bc_kg": 167.12815974343215,
+                "fuel_cost": 345221.6445548111,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 345221.6445548111
+              },
+              {
+                "fuel": "MGO",
+                "price": 693.9171855535175,
+                "requires_scrubber": false,
+                "speed": 11.813017183039955,
+                "tce_per_day": 21652.146288789572,
+                "total_bc_kg": 155.10901212255737,
+                "fuel_cost": 349703.80169495684,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 349703.80169495684
+              },
+              {
+                "fuel": "HSFO",
+                "price": 482.39445836798154,
+                "requires_scrubber": true,
+                "speed": 14.05516205855023,
+                "tce_per_day": 23248.62947812616,
+                "total_bc_kg": 87.17620380189447,
+                "fuel_cost": 333635.0670328755,
+                "scrubber_cost": 70272.25138742768,
+                "all_in_cost": 403907.31842030317
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 22681.994079031778,
+          "mean_bc_kg": 132.7435478426421
+        }
+      },
+      {
+        "seed": 2071,
+        "decisions": [
+          {
+            "agent_id": "agent_tce",
+            "archetype": "tce_maximizer",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 13.920932702079984,
+            "tce_per_day": 22765.7663369119,
+            "total_bc_kg": 88.25805808248914,
+            "chosen_utility": 22765.7663369119,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 595.5955410728635,
+                "requires_scrubber": false,
+                "speed": 12.353775394199333,
+                "tce_per_day": 22461.560216571477,
+                "total_bc_kg": 172.72720551189957,
+                "fuel_cost": 335523.6804154074,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 335523.6804154074
+              },
+              {
+                "fuel": "MGO",
+                "price": 737.4984524809764,
+                "requires_scrubber": false,
+                "speed": 11.1506847576522,
+                "tce_per_day": 20218.71324674105,
+                "total_bc_kg": 144.88376701768564,
+                "fuel_cost": 346154.5338624032,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 346154.5338624032
+              },
+              {
+                "fuel": "HSFO",
+                "price": 463.76348823226886,
+                "requires_scrubber": true,
+                "speed": 13.920932702079984,
+                "tce_per_day": 22765.7663369119,
+                "total_bc_kg": 88.25805808248914,
+                "fuel_cost": 325391.2163710637,
+                "scrubber_cost": 69989.11451709308,
+                "all_in_cost": 395380.3308881568
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_risk",
+            "archetype": "risk_averse",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.353775394199333,
+            "tce_per_day": 22461.560216571477,
+            "total_bc_kg": 172.72720551189957,
+            "chosen_utility": 22461.560216571477,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 595.5955410728635,
+                "requires_scrubber": false,
+                "speed": 12.353775394199333,
+                "tce_per_day": 22461.560216571477,
+                "total_bc_kg": 172.72720551189957,
+                "fuel_cost": 335523.6804154074,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 335523.6804154074
+              },
+              {
+                "fuel": "MGO",
+                "price": 737.4984524809764,
+                "requires_scrubber": false,
+                "speed": 11.1506847576522,
+                "tce_per_day": 20218.71324674105,
+                "total_bc_kg": 144.88376701768564,
+                "fuel_cost": 346154.5338624032,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 346154.5338624032
+              },
+              {
+                "fuel": "HSFO",
+                "price": 463.76348823226886,
+                "requires_scrubber": true,
+                "speed": 13.920932702079984,
+                "tce_per_day": 22765.7663369119,
+                "total_bc_kg": 88.25805808248914,
+                "fuel_cost": 325391.2163710637,
+                "scrubber_cost": 69989.11451709308,
+                "all_in_cost": 395380.3308881568
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_capital",
+            "archetype": "capital_constrained",
+            "chosen_fuel": "VLSFO",
+            "chosen_speed": 12.353775394199333,
+            "tce_per_day": 22461.560216571477,
+            "total_bc_kg": 172.72720551189957,
+            "chosen_utility": 22461.560216571477,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 595.5955410728635,
+                "requires_scrubber": false,
+                "speed": 12.353775394199333,
+                "tce_per_day": 22461.560216571477,
+                "total_bc_kg": 172.72720551189957,
+                "fuel_cost": 335523.6804154074,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 335523.6804154074
+              },
+              {
+                "fuel": "MGO",
+                "price": 737.4984524809764,
+                "requires_scrubber": false,
+                "speed": 11.1506847576522,
+                "tce_per_day": 20218.71324674105,
+                "total_bc_kg": 144.88376701768564,
+                "fuel_cost": 346154.5338624032,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 346154.5338624032
+              },
+              {
+                "fuel": "HSFO",
+                "price": 463.76348823226886,
+                "requires_scrubber": true,
+                "speed": 13.920932702079984,
+                "tce_per_day": 22765.7663369119,
+                "total_bc_kg": 88.25805808248914,
+                "fuel_cost": 325391.2163710637,
+                "scrubber_cost": 69989.11451709308,
+                "all_in_cost": 395380.3308881568
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_env",
+            "archetype": "environmental",
+            "chosen_fuel": "MGO",
+            "chosen_speed": 11.1506847576522,
+            "tce_per_day": 20218.71324674105,
+            "total_bc_kg": 144.88376701768564,
+            "chosen_utility": -1513.8518059117996,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 595.5955410728635,
+                "requires_scrubber": false,
+                "speed": 12.353775394199333,
+                "tce_per_day": 22461.560216571477,
+                "total_bc_kg": 172.72720551189957,
+                "fuel_cost": 335523.6804154074,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 335523.6804154074
+              },
+              {
+                "fuel": "MGO",
+                "price": 737.4984524809764,
+                "requires_scrubber": false,
+                "speed": 11.1506847576522,
+                "tce_per_day": 20218.71324674105,
+                "total_bc_kg": 144.88376701768564,
+                "fuel_cost": 346154.5338624032,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 346154.5338624032
+              },
+              {
+                "fuel": "HSFO",
+                "price": 463.76348823226886,
+                "requires_scrubber": true,
+                "speed": 13.920932702079984,
+                "tce_per_day": 22765.7663369119,
+                "total_bc_kg": 88.25805808248914,
+                "fuel_cost": 325391.2163710637,
+                "scrubber_cost": 69989.11451709308,
+                "all_in_cost": 395380.3308881568
+              }
+            ]
+          },
+          {
+            "agent_id": "agent_bc",
+            "archetype": "bc_focused",
+            "chosen_fuel": "HSFO",
+            "chosen_speed": 13.920932702079984,
+            "tce_per_day": 22765.7663369119,
+            "total_bc_kg": 88.25805808248914,
+            "chosen_utility": 9527.05762453853,
+            "evaluations": [
+              {
+                "fuel": "VLSFO",
+                "price": 595.5955410728635,
+                "requires_scrubber": false,
+                "speed": 12.353775394199333,
+                "tce_per_day": 22461.560216571477,
+                "total_bc_kg": 172.72720551189957,
+                "fuel_cost": 335523.6804154074,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 335523.6804154074
+              },
+              {
+                "fuel": "MGO",
+                "price": 737.4984524809764,
+                "requires_scrubber": false,
+                "speed": 11.1506847576522,
+                "tce_per_day": 20218.71324674105,
+                "total_bc_kg": 144.88376701768564,
+                "fuel_cost": 346154.5338624032,
+                "scrubber_cost": 0.0,
+                "all_in_cost": 346154.5338624032
+              },
+              {
+                "fuel": "HSFO",
+                "price": 463.76348823226886,
+                "requires_scrubber": true,
+                "speed": 13.920932702079984,
+                "tce_per_day": 22765.7663369119,
+                "total_bc_kg": 88.25805808248914,
+                "fuel_cost": 325391.2163710637,
+                "scrubber_cost": 69989.11451709308,
+                "all_in_cost": 395380.3308881568
+              }
+            ]
+          }
+        ],
+        "summary": {
+          "n_agents": 5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          },
+          "mean_tce_per_day": 22134.67327074156,
+          "mean_bc_kg": 133.3708588412926
+        }
+      }
+    ],
+    "stability": [
+      {
+        "agent_id": "agent_tce",
+        "archetype": "tce_maximizer",
+        "dominant_choice": "HSFO",
+        "choice_counts": {
+          "HSFO": 8,
+          "VLSFO": 2
+        },
+        "choice_shares": {
+          "HSFO": 0.8,
+          "VLSFO": 0.2
+        },
+        "robustness": 0.8
+      },
+      {
+        "agent_id": "agent_risk",
+        "archetype": "risk_averse",
+        "dominant_choice": "VLSFO",
+        "choice_counts": {
+          "VLSFO": 9,
+          "HSFO": 1
+        },
+        "choice_shares": {
+          "VLSFO": 0.9,
+          "HSFO": 0.1
+        },
+        "robustness": 0.9
+      },
+      {
+        "agent_id": "agent_capital",
+        "archetype": "capital_constrained",
+        "dominant_choice": "VLSFO",
+        "choice_counts": {
+          "VLSFO": 10
+        },
+        "choice_shares": {
+          "VLSFO": 1.0
+        },
+        "robustness": 1.0
+      },
+      {
+        "agent_id": "agent_env",
+        "archetype": "environmental",
+        "dominant_choice": "MGO",
+        "choice_counts": {
+          "MGO": 10
+        },
+        "choice_shares": {
+          "MGO": 1.0
+        },
+        "robustness": 1.0
+      },
+      {
+        "agent_id": "agent_bc",
+        "archetype": "bc_focused",
+        "dominant_choice": "HSFO",
+        "choice_counts": {
+          "HSFO": 10
+        },
+        "choice_shares": {
+          "HSFO": 1.0
+        },
+        "robustness": 1.0
+      }
+    ],
+    "cross_seed": {
+      "agent_tce": {
+        "speed_mean": 14.268420176028979,
+        "speed_std": 1.0415249748196171,
+        "tce_mean": 24913.263981621894,
+        "tce_std": 2127.352250888839,
+        "bc_mean": 109.09650449770629,
+        "bc_std": 34.08136008015979
+      },
+      "agent_risk": {
+        "speed_mean": 13.04788086886019,
+        "speed_std": 0.9183153154539127,
+        "tce_mean": 24434.913395559863,
+        "tce_std": 2107.9468440280375,
+        "bc_mean": 170.14451458950754,
+        "bc_std": 27.457388728804933
+      },
+      "agent_capital": {
+        "speed_mean": 12.782790904690124,
+        "speed_std": 0.4547418248575459,
+        "tce_mean": 24192.326085391076,
+        "tce_std": 1917.7437518517086,
+        "bc_mean": 176.95135440692016,
+        "bc_std": 9.358135120247473
+      },
+      "agent_env": {
+        "speed_mean": 11.87432931693208,
+        "speed_std": 0.5540630510886332,
+        "tce_mean": 22476.538506447054,
+        "tce_std": 2188.4238293909157,
+        "bc_mean": 155.59358748260726,
+        "bc_std": 9.289724435176234
+      },
+      "agent_bc": {
+        "speed_mean": 14.469654128888886,
+        "speed_std": 0.7080317377963574,
+        "tce_mean": 24780.198364755815,
+        "tce_std": 2113.9210480804973,
+        "bc_mean": 90.60875259591373,
+        "bc_std": 4.524335214954782
+      }
+    },
+    "population_fuel_share_mean": {
+      "HSFO": 0.38,
+      "MGO": 0.2,
+      "VLSFO": 0.42000000000000004
+    },
+    "population_fuel_share_std": {
+      "HSFO": 0.10770329614269006,
+      "MGO": 0.0,
+      "VLSFO": 0.10770329614269006
+    }
+  }
+}

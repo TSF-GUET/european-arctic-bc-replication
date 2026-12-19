@@ -1,0 +1,731 @@
+{
+  "generated_at": "2026-12-01T09:45:54",
+  "result": {
+    "bc_scan": {
+      "axis": "bc_weight",
+      "fixed_bc_weight": null,
+      "fixed_scrubber_penalty": 0.0,
+      "points": [
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 24367.169
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 22094.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 19821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 17548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 15275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 10729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 6184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -2907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -11999.054
+        }
+      ],
+      "fuels_observed": [
+        "HSFO"
+      ]
+    },
+    "penalty_scan": {
+      "axis": "scrubber_penalty",
+      "fixed_bc_weight": 0.0,
+      "fixed_scrubber_penalty": null,
+      "points": [
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 24367.169
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 23867.169
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        }
+      ],
+      "fuels_observed": [
+        "HSFO",
+        "VLSFO"
+      ]
+    },
+    "joint_grid": {
+      "bc_weights": [
+        0.0,
+        25.0,
+        50.0,
+        75.0,
+        100.0,
+        150.0,
+        200.0,
+        300.0,
+        400.0
+      ],
+      "scrubber_penalties": [
+        0.0,
+        500.0,
+        1000.0,
+        1500.0,
+        2000.0,
+        2500.0,
+        3000.0,
+        4000.0
+      ],
+      "points": [
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 24367.169
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 22094.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 19821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 17548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 15275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 10729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 6184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -2907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 0.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -11999.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 23867.169
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 21594.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 19321.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 17048.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 14775.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 10229.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 5684.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -3407.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -12499.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 21094.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 18821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 16548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 14275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 9729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 5184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -3907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 1000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -12999.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 20594.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 18321.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 16048.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 13775.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 9229.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 4684.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -4407.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 1500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -13499.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 20094.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 17821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 15548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 13275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 8729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 4184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -4907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 2000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -13999.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 19594.28
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 17321.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 15048.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 12775.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 8229.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 3684.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -5407.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 2500.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -14499.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 19165.496
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 16821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 14548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 12275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 7729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 3184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -5907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 3000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -14999.054
+        },
+        {
+          "bc_weight": 0.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 23499.66
+        },
+        {
+          "bc_weight": 25.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "VLSFO",
+          "chosen_utility": 19165.496
+        },
+        {
+          "bc_weight": 50.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 15821.391
+        },
+        {
+          "bc_weight": 75.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 13548.502
+        },
+        {
+          "bc_weight": 100.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 11275.613
+        },
+        {
+          "bc_weight": 150.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 6729.836
+        },
+        {
+          "bc_weight": 200.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": 2184.058
+        },
+        {
+          "bc_weight": 300.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -6907.498
+        },
+        {
+          "bc_weight": 400.0,
+          "scrubber_penalty": 4000.0,
+          "exclude_scrubber": false,
+          "chosen_fuel": "HSFO",
+          "chosen_utility": -15999.054
+        }
+      ]
+    },
+    "share_sensitivity": {
+      "points": [
+        {
+          "scaling_factor": 0.5,
+          "fuel_shares": {
+            "HSFO": 0.6,
+            "VLSFO": 0.4
+          }
+        },
+        {
+          "scaling_factor": 0.75,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          }
+        },
+        {
+          "scaling_factor": 1.0,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          }
+        },
+        {
+          "scaling_factor": 1.25,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          }
+        },
+        {
+          "scaling_factor": 1.5,
+          "fuel_shares": {
+            "HSFO": 0.4,
+            "VLSFO": 0.4,
+            "MGO": 0.2
+          }
+        }
+      ],
+      "share_ranges": {
+        "HSFO": [
+          0.4,
+          0.6
+        ],
+        "MGO": [
+          0.0,
+          0.2
+        ],
+        "VLSFO": [
+          0.4,
+          0.4
+        ]
+      }
+    }
+  }
+}

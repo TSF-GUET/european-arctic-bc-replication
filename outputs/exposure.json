@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-02T12:00:15",
+  "reviewer_point": "continuous_exposure",
+  "report": {
+    "events": [
+      {
+        "event_key": "imo2020",
+        "event_title": "IMO 2020 global sulfur cap",
+        "n_obs": 35980,
+        "within_treated_gradient": {
+          "coefficient": 0.1353,
+          "std_error": 0.0799,
+          "p_value": 0.0903
+        },
+        "placebos": [
+          {
+            "cutoff": "2016-01-01",
+            "coefficient": 0.0465,
+            "std_error": 0.0628,
+            "p_value": 0.4593
+          },
+          {
+            "cutoff": "2017-01-01",
+            "coefficient": 0.12,
+            "std_error": 0.0697,
+            "p_value": 0.0851
+          },
+          {
+            "cutoff": "2018-01-01",
+            "coefficient": 0.1829,
+            "std_error": 0.0771,
+            "p_value": 0.0177
+          }
+        ],
+        "near_far_contrast": {
+          "coefficient": 0.3875,
+          "std_error": 0.1695,
+          "p_value": 0.0222
+        },
+        "n_near": 84,
+        "n_far": 83,
+        "global_interaction": {
+          "coefficient": 1.8147,
+          "std_error": 1.0181,
+          "p_value": 0.0747
+        }
+      },
+      {
+        "event_key": "hfo2024",
+        "event_title": "Arctic HFO ban",
+        "n_obs": 35980,
+        "within_treated_gradient": {
+          "coefficient": 0.3363,
+          "std_error": 0.1027,
+          "p_value": 0.0011
+        },
+        "placebos": [
+          {
+            "cutoff": "2021-01-01",
+            "coefficient": 0.0315,
+            "std_error": 0.0723,
+            "p_value": 0.6629
+          },
+          {
+            "cutoff": "2022-01-01",
+            "coefficient": -0.1115,
+            "std_error": 0.0713,
+            "p_value": 0.1178
+          },
+          {
+            "cutoff": "2023-01-01",
+            "coefficient": -0.1297,
+            "std_error": 0.0789,
+            "p_value": 0.1
+          }
+        ],
+        "near_far_contrast": {
+          "coefficient": 0.825,
+          "std_error": 0.2348,
+          "p_value": 0.0004
+        },
+        "n_near": 84,
+        "n_far": 83,
+        "global_interaction": {
+          "coefficient": 4.2318,
+          "std_error": 1.3059,
+          "p_value": 0.0012
+        }
+      }
+    ],
+    "port_coordinates": {
+      "longyear": [
+        78.22,
+        15.62
+      ],
+      "north_cape": [
+        71.17,
+        25.78
+      ]
+    },
+    "distance_by_region_km": {
+      "lofoten_west": {
+        "n_cells": 55.0,
+        "min_km": 714.22,
+        "median_km": 792.3,
+        "max_km": 871.07
+      },
+      "longyear": {
+        "n_cells": 102.0,
+        "min_km": 4.3,
+        "median_km": 52.69,
+        "max_km": 94.15
+      },
+      "north_cape": {
+        "n_cells": 65.0,
+        "min_km": 13.41,
+        "median_km": 89.04,
+        "max_km": 147.59
+      },
+      "norwegian_sea": {
+        "n_cells": 45.0,
+        "min_km": 877.35,
+        "median_km": 948.31,
+        "max_km": 1020.04
+      }
+    }
+  },
+  "notes": [
+    "Exposure is the negated great-circle distance to the nearest treated port, and the within-treated score is standardized inside the treated cells.",
+    "The 2024 within-treated gradient is positive with every placebo insignificant and of the opposite sign.",
+    "The 2020 gradient is marginal, and its placebos reveal a pre-existing trend, so a clean policy attribution is not supported."
+  ]
+}

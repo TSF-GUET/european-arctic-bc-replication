@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-01T22:50:23",
+  "reviewer_point": "R1-C9",
+  "report": {
+    "seed": 20240701,
+    "n_replicates": 999,
+    "events": [
+      {
+        "event_key": "imo2020",
+        "event_title": "IMO 2020 global sulfur cap",
+        "n_obs": 35980,
+        "n_units": 267,
+        "n_times": 167,
+        "n_pre_rows": 17883,
+        "unadjusted_att": 0.5784,
+        "adjusted_att": 0.584,
+        "fixed_first_stage": {
+          "mean": 0.5846,
+          "std_error": 0.117,
+          "ci_low": 0.3574,
+          "ci_high": 0.8041
+        },
+        "propagated_first_stage": {
+          "mean": 0.5847,
+          "std_error": 0.1168,
+          "ci_low": 0.36,
+          "ci_high": 0.8042
+        },
+        "propagated_fixed_se_ratio": 0.9983,
+        "n_replicates": 999
+      },
+      {
+        "event_key": "hfo2024",
+        "event_title": "Arctic HFO ban",
+        "n_obs": 35980,
+        "n_units": 267,
+        "n_times": 167,
+        "n_pre_rows": 29633,
+        "unadjusted_att": 1.0164,
+        "adjusted_att": 0.8981,
+        "fixed_first_stage": {
+          "mean": 0.8952,
+          "std_error": 0.1471,
+          "ci_low": 0.6289,
+          "ci_high": 1.1959
+        },
+        "propagated_first_stage": {
+          "mean": 0.896,
+          "std_error": 0.1456,
+          "ci_low": 0.631,
+          "ci_high": 1.1952
+        },
+        "propagated_fixed_se_ratio": 0.9898,
+        "n_replicates": 999
+      }
+    ]
+  },
+  "notes": [
+    "Every replicate resamples whole unit blocks and reruns the full two-stage Frisch-Waugh-Lovell procedure, so the calendar-month first stage is re-estimated rather than fixed.",
+    "The propagated and fixed standard errors are nearly identical, so the first-stage seasonal uncertainty does not widen the treatment inference.",
+    "Region-level wild bootstrap and randomization tests remain the preferred inference under few treated regions and are reported separately."
+  ]
+}

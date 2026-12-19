@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-12-02T10:00:21",
+  "reviewer_point": "C5_ef_joint_propagation",
+  "report": {
+    "seed": 20261202,
+    "n_draws": 2000,
+    "speed": 12.705,
+    "bc_quantiles": [
+      {
+        "quantity": "baseline_hfo",
+        "mean": 333.1045,
+        "p5": 236.6965,
+        "p50": 333.1696,
+        "p95": 428.9556
+      },
+      {
+        "quantity": "scrubbed_hfo",
+        "mean": 87.0292,
+        "p5": 35.8743,
+        "p50": 83.9169,
+        "p95": 152.6802
+      },
+      {
+        "quantity": "vlsfo",
+        "mean": 199.4017,
+        "p5": 128.0857,
+        "p50": 199.2376,
+        "p95": 270.6951
+      }
+    ],
+    "reduction_quantiles": [
+      {
+        "quantity": "scrubbed_reduction_percent",
+        "mean": 73.7169,
+        "p5": 58.9462,
+        "p50": 73.3306,
+        "p95": 88.7637
+      },
+      {
+        "quantity": "vlsfo_reduction_percent",
+        "mean": 38.0401,
+        "p5": 2.7749,
+        "p50": 39.961,
+        "p95": 65.1542
+      }
+    ],
+    "decision_frequencies": [
+      {
+        "decision": "scrubber_reduces_bc",
+        "description": "The scrubbed HFO path emits less black carbon than the unscrubbed baseline.",
+        "frequency": 1.0
+      },
+      {
+        "decision": "vlsfo_reduces_bc",
+        "description": "The VLSFO path emits less black carbon than the unscrubbed baseline.",
+        "frequency": 0.959
+      },
+      {
+        "decision": "scrubbed_below_vlsfo",
+        "description": "The scrubbed HFO path emits less black carbon than the VLSFO path.",
+        "frequency": 0.972
+      }
+    ]
+  },
+  "notes": [
+    "The three factors are sampled independently and jointly on every draw.",
+    "The joint design reaches corners that a one-at-a-time scan cannot reach.",
+    "The scrubber decision is fully robust, while the VLSFO and the ranking decisions hold on most but not every draw."
+  ]
+}

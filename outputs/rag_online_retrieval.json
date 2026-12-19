@@ -1,0 +1,323 @@
+{
+  "generated_at": "2026-12-01T01:17:54",
+  "embedder": "ArkVisionEmbedder",
+  "model": "ep-m-20261118120826-ccgk7",
+  "dimension": 2048,
+  "points": 58,
+  "boundary_ok": true,
+  "visible_event1": [
+    "bc_definition",
+    "ghg_initial_2018",
+    "mepc176",
+    "mepc259",
+    "mepc280"
+  ],
+  "visible_event2": [
+    "bc_definition",
+    "ghg4",
+    "ghg_initial_2018",
+    "ghg_strategy_2023",
+    "mepc176",
+    "mepc259",
+    "mepc280",
+    "mepc329",
+    "mepc329_exemptions"
+  ],
+  "queries": [
+    {
+      "query": "What is the global sulfur limit and which compliance options are available after 2020?",
+      "events": {
+        "event1": [
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Exhaust gas cleaning systems",
+            "score": 0.6119
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Core decision / The date is confirmed rather than postponed",
+            "score": 0.5978
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Compliant low-sulfur fuel",
+            "score": 0.5968
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Sulfur limits under Regulation 14 / Global sulfur cap timetable",
+            "score": 0.5899
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Core decision / A clean, mandatory and global obligation",
+            "score": 0.5806
+          }
+        ],
+        "event2": [
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Exhaust gas cleaning systems",
+            "score": 0.6076
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Core decision / The date is confirmed rather than postponed",
+            "score": 0.5925
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Compliant low-sulfur fuel",
+            "score": 0.5921
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Sulfur limits under Regulation 14 / Global sulfur cap timetable",
+            "score": 0.5833
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Core decision / A clean, mandatory and global obligation",
+            "score": 0.575
+          }
+        ]
+      }
+    },
+    {
+      "query": "Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?",
+      "events": {
+        "event1": [
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Exhaust gas cleaning systems",
+            "score": 0.6751
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Relationship with regional limits / Emission control areas remain stricter",
+            "score": 0.6369
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Compliant low-sulfur fuel",
+            "score": 0.6045
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Other regulated pollutants / Equivalent arrangements",
+            "score": 0.5978
+          },
+          {
+            "doc_id": "mepc259",
+            "section_path": "Role of the guidelines / The technical basis for equivalent compliance",
+            "score": 0.5962
+          }
+        ],
+        "event2": [
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Exhaust gas cleaning systems",
+            "score": 0.6751
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Relationship with regional limits / Emission control areas remain stricter",
+            "score": 0.6369
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Compliant low-sulfur fuel",
+            "score": 0.6045
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Other regulated pollutants / Equivalent arrangements",
+            "score": 0.5978
+          },
+          {
+            "doc_id": "mepc259",
+            "section_path": "Role of the guidelines / The technical basis for equivalent compliance",
+            "score": 0.5962
+          }
+        ]
+      }
+    },
+    {
+      "query": "Is heavy fuel oil banned in Arctic waters and which vessels are exempt?",
+      "events": {
+        "event1": [
+          {
+            "doc_id": "mepc176",
+            "section_path": "Sulfur limits under Regulation 14 / Global sulfur cap timetable",
+            "score": 0.5518
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Relationship with regional limits / Emission control areas remain stricter",
+            "score": 0.5499
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Other regulated pollutants / Nitrogen oxide tiers",
+            "score": 0.5447
+          },
+          {
+            "doc_id": "mepc176",
+            "section_path": "Sulfur limits under Regulation 14 / Emission control area timetable",
+            "score": 0.5375
+          },
+          {
+            "doc_id": "mepc280",
+            "section_path": "Compliance pathways / Exhaust gas cleaning systems",
+            "score": 0.5357
+          }
+        ],
+        "event2": [
+          {
+            "doc_id": "mepc329_exemptions",
+            "section_path": "Transitional construction-based exceptions / Protected fuel tank standards",
+            "score": 0.7052
+          },
+          {
+            "doc_id": "mepc329_exemptions",
+            "section_path": "Permanent functional exceptions / Safety, search and rescue, and spill response",
+            "score": 0.7029
+          },
+          {
+            "doc_id": "mepc329_exemptions",
+            "section_path": "Transitional construction-based exceptions / Polar Code category ships",
+            "score": 0.6928
+          },
+          {
+            "doc_id": "mepc329",
+            "section_path": "Two-stage application / Stage one from 1 July 2024",
+            "score": 0.6911
+          },
+          {
+            "doc_id": "mepc329",
+            "section_path": "Definition of the prohibited oils / Both use and carriage are restricted",
+            "score": 0.685
+          }
+        ]
+      }
+    },
+    {
+      "query": "How is black carbon defined and which measurement methods are recognized?",
+      "events": {
+        "event1": [
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Why a definition is needed / The Bond et al. (2013) assessment",
+            "score": 0.7238
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Why a definition is needed / Black carbon is an operational class rather than a pure chemical species",
+            "score": 0.6933
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "The four defining properties / Optical and thermal behaviour",
+            "score": 0.6873
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Distinction from related quantities / Consequence for emission accounting",
+            "score": 0.6838
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "The four defining properties / Solubility and morphology",
+            "score": 0.6757
+          }
+        ],
+        "event2": [
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Why a definition is needed / The Bond et al. (2013) assessment",
+            "score": 0.7255
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Why a definition is needed / Black carbon is an operational class rather than a pure chemical species",
+            "score": 0.6944
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "The four defining properties / Optical and thermal behaviour",
+            "score": 0.6891
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "Distinction from related quantities / Consequence for emission accounting",
+            "score": 0.6847
+          },
+          {
+            "doc_id": "bc_definition",
+            "section_path": "The four defining properties / Solubility and morphology",
+            "score": 0.6772
+          }
+        ]
+      }
+    },
+    {
+      "query": "What are the 2030 and 2050 greenhouse gas targets for international shipping?",
+      "events": {
+        "event1": [
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Levels of ambition / Carbon intensity targets",
+            "score": 0.706
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Levels of ambition / Absolute emissions target",
+            "score": 0.7036
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Candidate measure timeline / Medium and long-term measures",
+            "score": 0.6484
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Strategic role / The first sector-wide decarbonisation framework",
+            "score": 0.6382
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Strategic role / A vision and a set of candidate measures",
+            "score": 0.6238
+          }
+        ],
+        "event2": [
+          {
+            "doc_id": "ghg_strategy_2023",
+            "section_path": "Indicative checkpoints / The 2030 and 2040 milestones",
+            "score": 0.7187
+          },
+          {
+            "doc_id": "ghg_strategy_2023",
+            "section_path": "Levels of ambition / Net zero by or around 2050",
+            "score": 0.7178
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Levels of ambition / Carbon intensity targets",
+            "score": 0.706
+          },
+          {
+            "doc_id": "ghg_initial_2018",
+            "section_path": "Levels of ambition / Absolute emissions target",
+            "score": 0.7036
+          },
+          {
+            "doc_id": "ghg4",
+            "section_path": "Key headline findings / Share of global emissions",
+            "score": 0.6969
+          }
+        ]
+      }
+    }
+  ]
+}

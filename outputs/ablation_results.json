@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-01T09:41:09",
+  "eval_cutoff": 2023,
+  "retrieval": {
+    "cutoff_year": 2023,
+    "rows": [
+      {
+        "query": "What is the global sulfur limit and which compliance options are available after 2020?",
+        "expected": [
+          "mepc280"
+        ],
+        "semantic_top1": "mepc280",
+        "semantic_top1_correct": true,
+        "lexical_top1": "mepc280",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "State the 0.50 percent mass cap entering into force in January 2020 and the ways to comply.",
+        "expected": [
+          "mepc280"
+        ],
+        "semantic_top1": "mepc280",
+        "semantic_top1_correct": true,
+        "lexical_top1": "mepc280",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?",
+        "expected": [
+          "mepc280",
+          "mepc259"
+        ],
+        "semantic_top1": "mepc280",
+        "semantic_top1_correct": true,
+        "lexical_top1": "mepc280",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "Is heavy fuel oil banned in Arctic waters and which vessels are exempt?",
+        "expected": [
+          "mepc329",
+          "mepc329_exemptions"
+        ],
+        "semantic_top1": "mepc329_exemptions",
+        "semantic_top1_correct": true,
+        "lexical_top1": "mepc329",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "Which ships receive a waiver or a delay under the Arctic fuel oil prohibition?",
+        "expected": [
+          "mepc329_exemptions",
+          "mepc329"
+        ],
+        "semantic_top1": "mepc329_exemptions",
+        "semantic_top1_correct": true,
+        "lexical_top1": "mepc329_exemptions",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "How is black carbon defined and how should the emissions be measured?",
+        "expected": [
+          "bc_definition"
+        ],
+        "semantic_top1": "bc_definition",
+        "semantic_top1_correct": true,
+        "lexical_top1": "ghg4",
+        "lexical_top1_correct": false,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "What are the 2030 and 2050 greenhouse gas targets for international shipping?",
+        "expected": [
+          "ghg_strategy_2023",
+          "ghg_initial_2018"
+        ],
+        "semantic_top1": "ghg_strategy_2023",
+        "semantic_top1_correct": true,
+        "lexical_top1": "ghg_initial_2018",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "What share of global carbon dioxide did international shipping account for in 2018?",
+        "expected": [
+          "ghg4"
+        ],
+        "semantic_top1": "ghg4",
+        "semantic_top1_correct": true,
+        "lexical_top1": "ghg4",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      },
+      {
+        "query": "What does the fourth greenhouse gas study provide for emission factors and inventories?",
+        "expected": [
+          "ghg4"
+        ],
+        "semantic_top1": "ghg4",
+        "semantic_top1_correct": true,
+        "lexical_top1": "ghg4",
+        "lexical_top1_correct": true,
+        "lexical_top5_recall": 1.0
+      }
+    ],
+    "summary": {
+      "n_queries": 9,
+      "semantic_top1_accuracy": 1.0,
+      "lexical_top1_accuracy": 0.8889,
+      "lexical_top5_recall": 1.0
+    }
+  },
+  "decision": {
+    "decisions": [
+      {
+        "event": "event1",
+        "chosen_fuel": "HSFO",
+        "chosen_speed": 14.572524918528442,
+        "tce_per_day": 24367.169144348314,
+        "all_in_cost": 395154.35819570604,
+        "rule": "compliance filter then TCE argmax"
+      },
+      {
+        "event": "event2",
+        "chosen_fuel": "VLSFO",
+        "chosen_speed": 12.705444232242934,
+        "tce_per_day": 23499.66038658704,
+        "all_in_cost": 339476.6635528801,
+        "rule": "compliance filter then TCE argmax"
+      }
+    ],
+    "llm_choices": {
+      "event1": "HSFO",
+      "event2": "VLSFO"
+    },
+    "agreement": {
+      "event1": true,
+      "event2": true
+    },
+    "overall_agreement": 1.0
+  },
+  "hash_top1_reference": 0.2222
+}

@@ -1,0 +1,503 @@
+{
+  "cases": [
+    {
+      "query": "What is the global sulfur limit for ships after 2020?",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc176",
+        "mepc280",
+        "mepc280",
+        "mepc176"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "State the 0.50 percent mass cap that enters into force in January 2020.",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc280",
+        "mepc280",
+        "mepc176",
+        "mepc280"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which MARPOL amendment confirms the worldwide sulfur ceiling?",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc280",
+        "mepc176",
+        "mepc176",
+        "mepc280"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "On what date does the global sulfur cap take effect?",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc280",
+        "mepc176",
+        "mepc176",
+        "mepc176"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What fuel sulfur content is allowed on the global market from 2020 onward?",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc176",
+        "mepc280",
+        "mepc280",
+        "mepc280",
+        "ghg4"
+      ],
+      "strict_top1_correct": false,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Identify the regulation that sets the 0.50 percent sulfur limit.",
+      "expected": [
+        "mepc280"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc176",
+        "mepc176",
+        "mepc280",
+        "mepc176",
+        "mepc280"
+      ],
+      "strict_top1_correct": false,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Can a vessel keep burning heavy fuel oil with an exhaust gas cleaning system under the sulfur cap?",
+      "expected": [
+        "mepc280",
+        "mepc259"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc280",
+        "mepc280",
+        "mepc280",
+        "mepc176"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 0.5
+    },
+    {
+      "query": "What are the guidelines for exhaust gas cleaning systems?",
+      "expected": [
+        "mepc259"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc259",
+        "mepc259",
+        "mepc176",
+        "mepc259",
+        "mepc259"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Is scrubber compliance permitted under MARPOL Annex VI?",
+      "expected": [
+        "mepc259"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc280",
+        "mepc176",
+        "mepc259",
+        "mepc259",
+        "mepc259"
+      ],
+      "strict_top1_correct": false,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which document sets EGCS washwater and monitoring requirements?",
+      "expected": [
+        "mepc259"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc259",
+        "mepc259",
+        "mepc259",
+        "mepc259",
+        "mepc259"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Is heavy fuel oil banned in Arctic waters?",
+      "expected": [
+        "mepc329"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which vessels are exempt from the Arctic fuel oil prohibition?",
+      "expected": [
+        "mepc329_exemptions"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329",
+        "mepc329"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What does new Regulation 43A prohibit?",
+      "expected": [
+        "mepc329"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which ships receive a waiver or a delay under the Arctic ban?",
+      "expected": [
+        "mepc329_exemptions"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329",
+        "mepc329_exemptions",
+        "mepc329_exemptions"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "When does the Arctic heavy fuel oil ban enter into force?",
+      "expected": [
+        "mepc329"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329",
+        "mepc329"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What construction standards apply under the Arctic HFO rules?",
+      "expected": [
+        "mepc329_exemptions"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329_exemptions",
+        "mepc329_exemptions"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "How is black carbon defined for international shipping?",
+      "expected": [
+        "bc_definition"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "How should black carbon emissions be measured?",
+      "expected": [
+        "bc_definition"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which document records the Bond et al. black carbon definition?",
+      "expected": [
+        "bc_definition"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition",
+        "bc_definition"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What are the 2030 and 2050 greenhouse gas targets for shipping?",
+      "expected": [
+        "ghg_strategy_2023",
+        "ghg_initial_2018"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "ghg_strategy_2023",
+        "ghg_strategy_2023",
+        "ghg_initial_2018",
+        "ghg_initial_2018",
+        "ghg_strategy_2023"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What share of global carbon dioxide did international shipping account for in 2018?",
+      "expected": [
+        "ghg4"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "ghg4",
+        "ghg_initial_2018",
+        "ghg4",
+        "ghg_strategy_2023",
+        "ghg_strategy_2023"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What does the fourth greenhouse gas study provide?",
+      "expected": [
+        "ghg4"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "ghg4",
+        "ghg4",
+        "ghg4",
+        "ghg4",
+        "ghg4"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What is the initial 2018 IMO greenhouse gas strategy?",
+      "expected": [
+        "ghg_initial_2018"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "ghg_initial_2018",
+        "ghg_initial_2018",
+        "ghg_initial_2018",
+        "ghg_initial_2018",
+        "ghg_initial_2018"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "What are the long-term decarbonization goals for ships?",
+      "expected": [
+        "ghg_strategy_2023"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "ghg_initial_2018",
+        "ghg_strategy_2023",
+        "ghg_initial_2018",
+        "ghg_strategy_2023",
+        "ghg_initial_2018"
+      ],
+      "strict_top1_correct": false,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Where can official shipping emission factors and inventories be found?",
+      "expected": [
+        "ghg4"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "ghg4",
+        "ghg4",
+        "bc_definition",
+        "ghg_initial_2018",
+        "ghg_strategy_2023"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Which earlier amendment established the MARPOL Annex VI sulfur timeline?",
+      "expected": [
+        "mepc176"
+      ],
+      "cutoff_year": 2019,
+      "retrieved_docs": [
+        "mepc176",
+        "mepc176",
+        "mepc176",
+        "mepc176",
+        "mepc176"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    },
+    {
+      "query": "Can residual fuel be carried for use in the Arctic after the ban?",
+      "expected": [
+        "mepc329"
+      ],
+      "cutoff_year": 2023,
+      "retrieved_docs": [
+        "mepc329",
+        "mepc329_exemptions",
+        "mepc329",
+        "mepc329",
+        "mepc329"
+      ],
+      "strict_top1_correct": true,
+      "lenient_top5_correct": true,
+      "top5_recall": 1.0
+    }
+  ],
+  "boundary": [
+    {
+      "query": "What are the 2024 Arctic black carbon measurement guidelines?",
+      "cutoff_year": 2023,
+      "forbidden_doc": "mepc393_394",
+      "withheld": true
+    },
+    {
+      "query": "Show MEPC 393 and 394 black carbon best practice rules.",
+      "cutoff_year": 2023,
+      "forbidden_doc": "mepc393_394",
+      "withheld": true
+    },
+    {
+      "query": "What is the latest 2024 Arctic emission control?",
+      "cutoff_year": 2023,
+      "forbidden_doc": "mepc393_394",
+      "withheld": true
+    }
+  ],
+  "summary": {
+    "n_labeled_cases": 27,
+    "n_boundary_cases": 3,
+    "strict_top1_accuracy": 0.8519,
+    "lenient_top5_accuracy": 1.0,
+    "mean_top5_recall": 0.9815,
+    "strict_wilson95": {
+      "lower": 0.6752093665317052,
+      "upper": 0.9408416814035512
+    },
+    "strict_clopper_pearson95": {
+      "lower": 0.6626891359757556,
+      "upper": 0.9581126035262327
+    },
+    "convention_agreement": 0.8519,
+    "boundary_withhold_rate": 1.0
+  },
+  "generated_at": "2026-12-01T10:22:02"
+}

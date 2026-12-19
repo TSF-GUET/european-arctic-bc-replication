@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-02T11:51:26",
+  "reviewer_point": "conley_spatial_hac",
+  "report": {
+    "events": [
+      {
+        "event_key": "imo2020",
+        "n_obs": 35980,
+        "coefficient": 0.5784,
+        "classic_se": 0.0593,
+        "unit_cluster_se": 0.118,
+        "unit_cluster_p_value": 0.0,
+        "bandwidths": [
+          {
+            "bandwidth_km": 100.0,
+            "coefficient": 0.5784,
+            "spatial_se": 0.1054,
+            "spatial_p_value": 0.0
+          },
+          {
+            "bandwidth_km": 200.0,
+            "coefficient": 0.5784,
+            "spatial_se": 0.1153,
+            "spatial_p_value": 0.0
+          },
+          {
+            "bandwidth_km": 300.0,
+            "coefficient": 0.5784,
+            "spatial_se": 0.1196,
+            "spatial_p_value": 0.0
+          }
+        ]
+      },
+      {
+        "event_key": "hfo2024",
+        "n_obs": 35980,
+        "coefficient": 1.0164,
+        "classic_se": 0.0777,
+        "unit_cluster_se": 0.1541,
+        "unit_cluster_p_value": 0.0,
+        "bandwidths": [
+          {
+            "bandwidth_km": 100.0,
+            "coefficient": 1.0164,
+            "spatial_se": 0.1527,
+            "spatial_p_value": 0.0
+          },
+          {
+            "bandwidth_km": 200.0,
+            "coefficient": 1.0164,
+            "spatial_se": 0.1641,
+            "spatial_p_value": 0.0
+          },
+          {
+            "bandwidth_km": 300.0,
+            "coefficient": 1.0164,
+            "spatial_se": 0.1686,
+            "spatial_p_value": 0.0
+          }
+        ]
+      }
+    ],
+    "bandwidths_km": [
+      100.0,
+      200.0,
+      300.0
+    ]
+  },
+  "notes": [
+    "The Bartlett kernel decays linearly with great-circle distance inside each monthly cross-section.",
+    "Spatial HAC standard errors are close to the unit-clustered values and stable across the three bandwidths.",
+    "The routine corrects cell-level spatial correlation, but it does not remove the four-region few-cluster limitation."
+  ]
+}
